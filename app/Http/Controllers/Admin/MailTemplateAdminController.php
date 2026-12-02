@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Mail\MailTemplates;
 use App\Mail\TemplatedMail;
 use App\Models\MailTemplate;
+use App\Notifications\Manuscripts\PublicationFeeRequest;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -19,8 +20,8 @@ use Inertia\Response;
  */
 class MailTemplateAdminController extends Controller
 {
-    /** Sample values for the preview. */
-    private const SAMPLE = [
+    /** Sample values for the preview (and `php artisan mail:sample`). */
+    public const SAMPLE = [
         'name' => 'Ana Petrovska',
         'title' => 'Development and validation of an HPLC-UV method for paracetamol and caffeine in tablets',
         'reference' => 'MPB-2026-0042',
@@ -36,6 +37,16 @@ class MailTemplateAdminController extends Controller
         'review_by' => '7 December 2026',
         'reason' => 'Reason: I am travelling this month.',
     ];
+
+    /**
+     * The sample values in a language, with the real payment details.
+     *
+     * @return array<string, string>
+     */
+    public static function sample(string $locale): array
+    {
+        return [...self::SAMPLE, ...PublicationFeeRequest::details($locale)];
+    }
 
     public function index(): Response
     {
@@ -147,7 +158,7 @@ class MailTemplateAdminController extends Controller
         App::setLocale($data['locale']);
 
         try {
-            $mail = TemplatedMail::build($key, $data['subject'], $data['body'], self::SAMPLE, url('/'), $data['locale']);
+            $mail = TemplatedMail::build($key, $data['subject'], $data['body'], self::sample($data['locale']), url('/'), $data['locale']);
             $html = (string) $mail->render();
         } finally {
             App::setLocale($previous);

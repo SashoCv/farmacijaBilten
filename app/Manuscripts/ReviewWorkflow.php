@@ -12,6 +12,7 @@ use App\Models\Manuscript;
 use App\Models\ManuscriptDecision;
 use App\Models\ReviewAssignment;
 use App\Models\User;
+use App\Notifications\Manuscripts\PublicationFeeRequest;
 use App\Notifications\Reviews\DecisionLetter;
 use App\Notifications\Reviews\InvitationAnswered;
 use App\Notifications\Reviews\InvitationWithdrawn;
@@ -273,6 +274,11 @@ final class ReviewWorkflow
         });
 
         $m->submitter->notify(new DecisionLetter($m, $decision));
+
+        // Accepted: the author also gets the publication fee and where to pay it.
+        if ($type === DecisionType::Accept && PublicationFeeRequest::charged()) {
+            $m->submitter->notify(new PublicationFeeRequest($m));
+        }
 
         return $decision;
     }

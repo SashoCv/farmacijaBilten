@@ -10,7 +10,8 @@ namespace App\Mail;
  *
  * Text format: paragraphs separated by a blank line; {placeholders} are
  * replaced; a paragraph that is just {button} places the button there; a
- * paragraph starting with "> " is shown as a quotation (letters).
+ * paragraph starting with "> " is shown as a quotation (letters); a
+ * paragraph whose lines start with "| " is shown as a box (payment details).
  */
 final class MailTemplates
 {
@@ -46,6 +47,17 @@ final class MailTemplates
                 'body' => [
                     'en' => "Dear {name},\n\nThe editorial office has reached a decision on your manuscript “{title}”: **{decision}**.\n\n{letter}\n\n{button}",
                     'mk' => "Почитувани {name},\n\nРедакцијата донесе одлука за вашиот ракопис „{title}“: **{decision}**.\n\n{letter}\n\n{button}",
+                ],
+            ],
+            'publication_fee' => [
+                'audience' => 'author',
+                'description' => 'Sent automatically with the acceptance: the publication fee and the account to pay it to.',
+                'placeholders' => $person + $manuscript + $journal + ['amount' => 'The fee (e.g. 50 EUR)', 'recipient' => 'Account holder', 'account' => 'Account number (IBAN)', 'bank' => 'Bank'],
+                'action' => ['en' => 'Open your manuscript', 'mk' => 'Отворете го ракописот'],
+                'subject' => ['en' => 'Accepted – publication fee for {reference}', 'mk' => 'Прифатен труд – котизација за објавување ({reference})'],
+                'body' => [
+                    'en' => "Dear {name},\n\nCongratulations! Your manuscript “{title}” ({reference}) has been accepted for publication in the {journal}.\n\nTo have the article published, please pay the publication fee of **{amount}** to the following account:\n\n| **Account holder:** {recipient}\n| **Account (IBAN):** {account}\n| **Bank:** {bank}\n| **Amount:** {amount}\n| **Payment reference:** Publication fee {reference}\n\nPlease quote {reference} with the payment so we can match it to your article. We prepare the article for publication as soon as the payment is recorded.\n\nIf you need an invoice or have a question about the payment, simply reply to this e-mail.\n\n{button}",
+                    'mk' => "Почитувани {name},\n\nВи честитаме! Вашиот ракопис „{title}“ ({reference}) е прифатен за објавување во {journal}.\n\nЗа трудот да биде објавен, ве молиме уплатете котизација за објавување од **{amount}** на следнава сметка:\n\n| **Примач:** {recipient}\n| **Жиро-сметка:** {account}\n| **Банка:** {bank}\n| **Износ:** {amount}\n| **Цел на дознака:** Котизација за објавување {reference}\n\nВе молиме во целта на дознаката наведете го бројот {reference}, за да ја поврземе уплатата со вашиот труд. Трудот го подготвуваме за објавување штом уплатата ќе биде евидентирана.\n\nАко ви треба фактура или имате прашање за уплатата, само одговорете на оваа порака.\n\n{button}",
                 ],
             ],
             'message_to_author' => [

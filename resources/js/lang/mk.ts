@@ -1750,6 +1750,14 @@ const mk: Record<string, string> = {
         'Одлуката (на пр. Побарана мала ревизија)',
     'The letter written in the decision form':
         'Писмото напишано во формуларот за одлука',
+    'Sent automatically with the acceptance: the publication fee and the account to pay it to.':
+        'Се праќа автоматски со прифаќањето: котизацијата за објавување и сметката за уплата.',
+    'The fee (e.g. 50 EUR)': 'Котизацијата (на пр. 50 EUR)',
+    'Account holder': 'Примач',
+    'Account number (IBAN)': 'Жиро-сметка (IBAN)',
+    Bank: 'Банка',
+    'Lines starting with | are shown in a box (e.g. payment details).':
+        'Редовите што почнуваат со | се прикажуваат во рамка (на пр. податоци за уплата).',
     'A message the editorial office sends to the authors (a note marked "Send to the authors").':
         'Порака што редакцијата ја испраќа до авторите (белешка означена „Испрати до авторите“).',
     'The text of the message': 'Текстот на пораката',

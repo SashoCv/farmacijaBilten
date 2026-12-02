@@ -9,6 +9,7 @@ use App\Models\ManuscriptDecision;
 use App\Models\ReviewAssignment;
 use App\Models\User;
 use App\Notifications\Manuscripts\MessageFromEditors;
+use App\Notifications\Manuscripts\PublicationFeeRequest;
 use App\Notifications\Reviews\DecisionLetter;
 use App\Notifications\Reviews\InvitationAnswered;
 use App\Notifications\Reviews\InvitationWithdrawn;
@@ -274,6 +275,7 @@ class ReviewTest extends TestCase
         $this->assertSame(ManuscriptStatus::RevisionRequested, $m->status);
         $this->assertNotNull($m->revision_due_at);
         Notification::assertSentTo($this->author, DecisionLetter::class);
+        Notification::assertNotSentTo($this->author, PublicationFeeRequest::class);
 
         // The author sees "Reviewer 1", their comments and files for authors — never names or confidential notes.
         $this->actingAs($this->author)->get("/author/manuscripts/{$m->public_id}")->assertInertia(fn (Assert $page) => $page
@@ -316,6 +318,19 @@ class ReviewTest extends TestCase
         $this->actingAs($this->admin)->post("/admin/manuscripts/{$m->public_id}/decision", ['type' => 'accept', 'letter' => 'Accepted.'])->assertSessionHasNoErrors();
         $this->assertSame(ManuscriptStatus::Accepted, $m->fresh()->status);
         $this->assertSame(AssignmentStatus::Cancelled, $second->fresh()->status);
+
+        // With the acceptance the author is asked for the publication fee, with the account.
+        Notification::assertSentTo($this->author, PublicationFeeRequest::class, function (PublicationFeeRequest $n) {
+            app()->setLocale('mk');
+            $mail = $n->toMail($this->author);
+            $html = (string) $mail->render();
+
+            return str_contains($mail->subject, $n->manuscript->reference)
+                && str_contains($html, 'MK07300000004607051')
+                && str_contains($html, 'Комерцијална банка АД Скопје')
+                && str_contains($html, '50 EUR')
+                && str_contains($html, 'class="panel"');
+        });
         $this->assertSame(2, ManuscriptDecision::count());
         $this->actingAs($this->admin)->post("/admin/manuscripts/{$m->public_id}/decision", ['type' => 'reject', 'letter' => 'x'])->assertSessionHasErrors('type');
 
@@ -388,6 +403,7 @@ class ReviewTest extends TestCase
             new InvitationAnswered($a),
             new ReviewReceived($a),
             new DecisionLetter($m, $decision),
+            new PublicationFeeRequest($m),
         ];
 
         foreach (['en', 'mk'] as $locale) {

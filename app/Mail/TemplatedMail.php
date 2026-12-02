@@ -5,6 +5,8 @@ namespace App\Mail;
 use App\Models\MailTemplate;
 use Illuminate\Notifications\Messages\MailMessage;
 use Illuminate\Support\Facades\Schema;
+use Illuminate\Support\HtmlString;
+use Illuminate\Support\Str;
 use InvalidArgumentException;
 
 /**
@@ -56,7 +58,7 @@ final class TemplatedMail
                 continue;
             }
 
-            $mail->line($paragraph);
+            $mail->line(self::isBox($paragraph) ? self::box($paragraph) : $paragraph);
         }
 
         // A template edited without {button} still links to the page.
@@ -92,6 +94,42 @@ final class TemplatedMail
 
             return array_key_exists($m[1], $vars) ? trim((string) $vars[$m[1]]) : $m[0];
         }, $text);
+    }
+
+    /** A paragraph whose every line starts with "|": a box of details (payment). */
+    private static function isBox(string $paragraph): bool
+    {
+        foreach (preg_split('/\R/u', $paragraph) ?: [] as $line) {
+            if (! str_starts_with(ltrim($line), '|')) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    /**
+     * The box as the mail theme's panel, one detail per line. Text is escaped;
+     * **bold** is kept. Written without blank lines so the Markdown of the
+     * mail passes it through, and with line breaks so the text version reads.
+     */
+    private static function box(string $paragraph): HtmlString
+    {
+        $lines = [];
+
+        foreach (preg_split('/\R/u', $paragraph) ?: [] as $line) {
+            $line = trim(ltrim(trim($line), '|'));
+
+            if ($line !== '') {
+                $lines[] = trim(Str::inlineMarkdown($line, ['html_input' => 'escape', 'allow_unsafe_links' => false]));
+            }
+        }
+
+        return new HtmlString(
+            '<table class="panel" width="100%" cellpadding="0" cellspacing="0" role="presentation"><tr><td class="panel-content"><table width="100%" cellpadding="0" cellspacing="0" role="presentation"><tr><td class="panel-item">'."\n"
+            .implode("<br>\n", $lines)."\n"
+            .'</td></tr></table></td></tr></table>'
+        );
     }
 
     /**

@@ -419,6 +419,11 @@ export default function MailTemplateEdit({
                                 <li>{t('**bold** makes text bold.')}</li>
                                 <li>
                                     {t(
+                                        'Lines starting with | are shown in a box (e.g. payment details).',
+                                    )}
+                                </li>
+                                <li>
+                                    {t(
                                         'A placeholder with no value (e.g. an empty message) is left out.',
                                     )}
                                 </li>

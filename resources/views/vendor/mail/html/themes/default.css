@@ -382,3 +382,21 @@ blockquote {
     padding: 4px 0 4px 14px;
     color: #2a3242;
 }
+
+/* Box of details (e.g. payment details: lines starting with "|" in a template). */
+.panel {
+    border-left: 4px solid #2c4a8a;
+    margin: 4px 0 20px;
+}
+
+.panel-content {
+    background-color: #f2f5fb;
+    color: #1d2433;
+    padding: 14px 18px;
+    font-size: 15px;
+    line-height: 1.7em;
+}
+
+.panel-content strong {
+    color: #1b2a4e;
+}

@@ -80,12 +80,19 @@ return [
         'url' => 'https://creativecommons.org/licenses/by/3.0/',
     ],
 
-    // TO CONFIRM: /guidelines/article-processing-charges says 50 EUR "upon
-    // acceptance of the article"; the DOAJ record says the journal has no APC.
+    // Publication fee, paid after acceptance (confirmed by the editorial office,
+    // December 2026). The author is e-mailed the payment details when the
+    // manuscript is accepted (mail template "publication_fee").
     'apc' => [
         'amount' => 50,
         'currency' => 'EUR',
         'charged' => 'on acceptance',
+        'payment' => [
+            'recipient' => 'Македонско фармацевтско друштво - Мак. фарм. билтен',
+            'account' => 'MK07300000004607051',
+            'bank_mk' => 'Комерцијална банка АД Скопје',
+            'bank_en' => 'Komercijalna banka AD Skopje',
+        ],
     ],
 
     // TO CONFIRM: the review policies page says "blind peer review", the

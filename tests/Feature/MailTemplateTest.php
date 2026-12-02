@@ -83,4 +83,17 @@ class MailTemplateTest extends TestCase
         $this->actingAs(User::factory()->author()->create())->get('/admin/mail-templates')->assertForbidden();
         $this->actingAs($admin)->get('/admin/mail-templates/nope')->assertNotFound();
     }
+
+    public function test_a_sample_of_a_template_can_be_sent_to_an_address(): void
+    {
+        $this->artisan('mail:sample', ['template' => 'publication_fee', 'email' => 'someone@example.org'])
+            ->expectsOutputToContain('(mk)')
+            ->expectsOutputToContain('(en)')
+            ->assertSuccessful();
+
+        $sent = app('mailer')->getSymfonyTransport()->messages();
+        $this->assertCount(2, $sent);
+        $this->assertStringContainsString('MK07300000004607051', $sent[0]->getOriginalMessage()->getHtmlBody());
+        $this->artisan('mail:sample', ['template' => 'nope', 'email' => 'someone@example.org'])->assertFailed();
+    }
 }
