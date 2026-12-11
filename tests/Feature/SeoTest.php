@@ -619,6 +619,25 @@ class SeoTest extends TestCase
         $this->assertSame('Macedonian Pharmaceutical Bulletin', (string) $xml->Identify->repositoryName);
     }
 
+    public function test_oai_requests_to_the_home_page_are_answered_like_oai(): void
+    {
+        foreach (['verb=Identify', 'verb=ListMetadataFormats', 'verb=ListRecords&metadataPrefix=oai_dc', 'verb=Bogus'] as $query) {
+            $response = $this->get('/?'.$query)->assertOk()->assertHeader('Content-Type', 'text/xml; charset=UTF-8');
+            $response->assertHeader('X-Robots-Tag', 'noindex');
+
+            $this->assertSame($this->base.'/oai', (string) $this->xml($response->getContent())->request, "Query: {$query}");
+        }
+
+        $xml = $this->xml($this->get('/?verb=Identify')->getContent());
+        $this->assertSame('Macedonian Pharmaceutical Bulletin', (string) $xml->Identify->repositoryName);
+        $this->assertSame($this->base.'/oai', (string) $xml->Identify->baseURL);
+
+        // Everything else is still the home page, and other pages ignore "verb".
+        foreach (['/', '/?utm_source=x', '/archive?verb=Identify'] as $url) {
+            $this->get($url)->assertOk()->assertHeader('Content-Type', 'text/html; charset=utf-8');
+        }
+    }
+
     // -------------------------------------------------------------- helpers
 
     /**
