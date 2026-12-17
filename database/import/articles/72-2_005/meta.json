@@ -1,0 +1,34 @@
+{
+    "issue": "72-2",
+    "title": "CFTR modulators and the changing natural history of cystic fibrosis",
+    "number": "005",
+    "move_existing_to": "008",
+    "pdf_pages": 14,
+    "fields": {
+        "authors": [
+            "Valentina Cvejoska Cholakovska",
+            "Aleksandra Acevska Jovanovska",
+            "Gordana Mirchevska"
+        ],
+        "affiliations": [
+            "Department of Pulmonology and Cystic Fibrosis, University Children's Clinic, Faculty of Medicine, Ss. Cyril and Methodius University in Skopje, Mother Theresa 17, 1000 Skopje, Republic of North Macedonia",
+            "Department of Hematology and Oncology, University Children’s Clinic, Faculty of Medicine, Ss. Cyril and Methodius University in Skopje, Mother Theresa 17, 1000 Skopje, Republic of North Macedonia",
+            "Institute of Microbiology and Parasitology, Faculty of Medicine, Ss Cyril and Methodius University in Skopje, 50 Divizija 6, 1000 Skopje, Republic of North Macedonia"
+        ],
+        "type": "Review paper",
+        "pages": "57–70",
+        "doi": "10.33320/maced.pharm.bull.2026.72.02.005",
+        "abstract": "Cystic fibrosis (CF) is an autosomal recessive genetic disorder caused by CFTR mutations, where defective chloride transport leads to viscous secretions and progressive multisystem dysfunction. Persistent infection and inflammation compromise lung function, making respiratory involvement the primary driver of morbidity and mortality in people with CF (pwCF). Advances in CFTR modulator therapy, potentiators and correctors, have transformed disease management and its clinical course. Ivacaftor, the first approved potentiator, showed significant benefits in patients with gating mutations, while lumacaftor–ivacaftor and tezacaftor–ivacaftor improved outcomes in F508del homozygotes. More recently, the triple therapy elexacaftor–tezacaftor–ivacaftor (ETI) and the newer vanzacaftor–tezacaftor–deutivacaftor (VTD) have further improved respiratory outcomes, nutritional parameters, and patient quality of life, with VTD offering once daily dosing. Modulator therapy reduces pulmonary exacerbations, improves radiological findings, and benefits sinonasal health. Effects on extrapulmonary manifestations are variable: liver disease outcomes remain uncertain, pancreatic function may partially recover with early treatment, and glucose metabolism shows improvement, though risks of obesity are emerging. The extension of life expectancy brings forward new concerns, notably cardiovascular conditions, mental health issues and malignancies. CFTR modulators have revolutionized CF care in pwCF, extending survival and improving overall quality of life. They represent a paradigm shift, underscoring the importance of early intervention, individualized nutritional support, and updated surveillance strategies for long term health. Challenges remain for the patients with rare or nonsense mutations not responsive to current modulators, highlighting the need for novel therapeutic approaches.",
+        "keywords": [
+            "Cystic fibrosis",
+            "CFTR modulators",
+            "ivacaftor",
+            "elexacaftor–tezacaftor–ivacaftor (ETI)",
+            "people with cystic fibrosis (pwCF)",
+            "vanzacaftor–tezacaftor–deutivacaftor (VTD)"
+        ],
+        "history": "Received: May 2026; Accepted: September 2026",
+        "received_at": "2026-05-01",
+        "accepted_at": "2026-09-01"
+    }
+}
