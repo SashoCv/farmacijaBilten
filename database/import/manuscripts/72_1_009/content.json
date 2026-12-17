@@ -1,0 +1,4805 @@
+{
+ "schema": 1,
+ "title": {
+  "type": "doc",
+  "content": [
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "288ffdd3-7de0-4da1-88a8-37a674542082"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Formulation and quality evaluation of a magistral topical erythromycin gel"
+     }
+    ]
+   }
+  ]
+ },
+ "runningTitle": "Magistral topical erythromycin gel",
+ "abstract": {
+  "type": "doc",
+  "content": [
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "be8a35f7-078a-461b-8b18-426236b552ad"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "The aim of this study was to formulate and evaluate a 2% erythromycin gel prepared as a magistral semisolid dosage form, and to assess its physicochemical properties, microbiological quality, and stability, as well as to validate an HPLC method for quantitative analysis."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "8f92c1e4-9b6f-4f0a-8a12-1dd308f3354b"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "The erythromycin gel was prepared using standard compounding procedures. The formulation was evaluated for organoleptic properties, pH, density, and homogeneity. Chemical analysis was performed using a validated high-performance liquid chromatography (HPLC) method, including assessment of linearity and accuracy. Microbiological quality was tested according to European Pharmacopoeia requirements. Stability was evaluated over a 28-day period under room temperature conditions."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "83cbed40-08d1-4775-8a40-64154fb87dd0"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "The prepared gel exhibited a homogeneous structure, acceptable appearance, and no phase separation. The pH values (7.26 for the active gel and 6.29 for placebo) were within a suitable range for topical application. The validated HPLC method showed good linearity and accuracy, with recovery values close to 100%. The erythromycin content was within pharmacopeial limits (90–110% of the declared concentration). Microbiological testing confirmed compliance with regulatory requirements, with no detected pathogenic microorganisms. Stability studies demonstrated a gradual decrease in erythromycin content over 28 days; however, all values remained within acceptable limits."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "a1cd885f-e9cc-4abb-8e7c-87fd9aaf3075"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "The developed erythromycin gel demonstrated satisfactory physicochemical, analytical, microbiological, and stability characteristics, indicating its suitability as a magistral topical formulation. The validated HPLC method was reliable for routine quality control. Further long-term stability studies are planned to establish the shelf life of the formulation."
+     }
+    ]
+   }
+  ]
+ },
+ "keywords": [
+  "erythromycin",
+  "topical gel",
+  "topical dosage form",
+  "magistral preparation",
+  "HPLC analysis",
+  "quality control",
+  "stability study",
+  "microbiological quality"
+ ],
+ "authors": [
+  {
+   "id": "au-1",
+   "givenName": "Katerina",
+   "familyName": "Petkovska Miteva",
+   "givenNameAlt": "Катерина",
+   "familyNameAlt": "Петковска Митева",
+   "email": "",
+   "orcid": "",
+   "phone": "",
+   "affiliations": [
+    "af-1"
+   ],
+   "corresponding": false
+  },
+  {
+   "id": "au-2",
+   "givenName": "Katerina",
+   "familyName": "Kochova",
+   "givenNameAlt": "Катерина",
+   "familyNameAlt": "Кочова",
+   "email": "",
+   "orcid": "",
+   "phone": "",
+   "affiliations": [
+    "af-2"
+   ],
+   "corresponding": false
+  },
+  {
+   "id": "au-3",
+   "givenName": "Irena",
+   "familyName": "Slaveska Spirevska",
+   "givenNameAlt": "Ирена",
+   "familyNameAlt": "Славеска Спиревска",
+   "email": "",
+   "orcid": "",
+   "phone": "",
+   "affiliations": [
+    "af-2"
+   ],
+   "corresponding": false
+  },
+  {
+   "id": "au-4",
+   "givenName": "Emilija",
+   "familyName": "Janevik-Ivanovska",
+   "givenNameAlt": "Емилија",
+   "familyNameAlt": "Јаневиќ-Ивановска",
+   "email": "emilija.janevik@ugd.edu.mk",
+   "orcid": "",
+   "phone": "",
+   "affiliations": [
+    "af-1"
+   ],
+   "corresponding": true
+  }
+ ],
+ "affiliations": [
+  {
+   "id": "af-1",
+   "text": "Faculty of Medical Sciences, Goce Delcev University, Krste Misirkov 10A, 2000 Stip, Republic of North Macedonia",
+   "textAlt": "Факултет за медицински науки, Универзитет „Гоце Делчев“, Крсте Мисирков 10A, 2000 Штип, Република Северна Македонија"
+  },
+  {
+   "id": "af-2",
+   "text": "Replek AD North Macedonia LLC, ul. Kozle 188, 1000 Skopje, Republic of North Macedonia",
+   "textAlt": "Реплек АД, Северна Македонија ЛЛЦ, ул. Козле 188, 1000 Скопје, Република Северна Македонија"
+  }
+ ],
+ "sections": [
+  {
+   "key": "introduction",
+   "heading": "Introduction",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "1a0bed7d-5986-4607-a931-29dc3ec245b2"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Erythromycin is a macrolide antibiotic (Fig. 1) widely used for the treatment of bacterial infections, particularly those affecting the skin, such as acne vulgaris and superficial pyodermas. It exhibits a broad spectrum of antimicrobial activity and has significant therapeutic value in both systemic and topical therapy."
+       }
+      ]
+     },
+     {
+      "type": "figure",
+      "attrs": {
+       "image": "fig1.png",
+       "alt": "Chemical structure of erythromycin",
+       "width": 50
+      },
+      "content": [
+       {
+        "type": "figureCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "Chemical structure of erythromycin (Adamantidi, T et al., 2024)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a3a0fce0-1872-4621-aed4-587e732300f3"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Systemically, erythromycin is effective against infections caused predominantly by Gram-positive bacteria and, to a lesser extent, Gram-negative organisms. Topically, it is primarily used in the management of acne vulgaris associated with "
+       },
+       {
+        "type": "text",
+        "text": "Propionibacterium acnes",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " ("
+       },
+       {
+        "type": "text",
+        "text": "Cutibacterium acnes",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "), where it acts not only by inhibiting bacterial protein synthesis but also by reducing lipase production at sub-minimum inhibitory concentrations, thereby decreasing inflammatory processes in the skin."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "0432995d-ec8c-4ecb-a872-7654572dbc3f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The mechanism of action of erythromycin involves reversible binding to the 50S ribosomal subunit of susceptible bacteria, leading to inhibition of protein synthesis and a primarily bacteriostatic effect. This mechanism underlies its clinical efficacy against a range of Gram-positive and selected Gram-negative pathogens (Platon eqt al., 2022). However, the therapeutic performance of erythromycin is highly dependent on the formulation used, as drug stability, skin penetration, and release kinetics significantly influence its bioavailability and clinical effectiveness."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "c8c9158e-8d35-46d0-8aea-0f44a34d025e"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Over the past decades, considerable efforts have been directed toward improving erythromycin formulations in order to overcome its physicochemical instability and enhance therapeutic outcomes. Among these, topical gel formulations have gained particular attention due to their favorable application properties and ability to deliver drugs directly to the site of action while minimizing systemic exposure. Studies have shown that advanced delivery systems, including lipid-based carriers and nanostructured systems, can further enhance the antimicrobial efficacy of erythromycin formulations (Abdallah et al., 2023; Elsewedy et al., 2024)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a6c7a700-a644-4a9d-8f6b-f4907792d410"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Topical gels are semisolid dosage forms consisting of a three-dimensional polymeric network that entraps liquid components, forming a structured and stable system. According to Aulton and Taylor (2022), gels represent versatile drug delivery systems that offer several advantages, including ease of application, improved patient compliance, controlled drug release, and targeted local action with minimal systemic absorption (Fig. 2). Their structural characteristics allow for efficient incorporation of both hydrophilic and lipophilic drugs, depending on formulation design."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "7e88f7c8-100c-4cc4-82f6-95d7b1996113"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Gels may be classified based on their dispersion medium as hydrogels, organogels, oleogels, and xerogels, or according to the nature of the gelling agent. Hydrogels are water-based systems suitable for hydrophilic drugs and provide rapid drug release with excellent biocompatibility. Organogels utilize organic solvents stabilized by gelling agents and are more appropriate for lipophilic drugs, often enhancing skin penetration. Oleogels are oil-based systems that can incorporate both hydrophilic and lipophilic components, while xerogels represent dried gel systems that are rehydrated prior to use, offering improved stability in certain formulations (Kuzina et al., 2023; Wang et al., 2025)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a462365d-bb61-4444-ae9c-960e3c232374"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Formulation of topical gels requires careful selection of excipients, including gelling agents, solvents, humectants, preservatives, and pH modifiers. The gelling agent plays a critical role in determining the rheological properties of the system, including viscosity, elasticity, and thixotropy, which directly affect spreadability, skin adhesion, and drug release behavior (Aulton & Taylor, 2018). For erythromycin, hydrogel-based systems are particularly suitable due to their compatibility with hydrophilic drugs and their ability to maintain a moist environment at the application site, which may enhance drug diffusion."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "5ed12db7-84df-4f5e-b8bf-2ccbb2a03671"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Magistral (compounded) preparations of erythromycin gel are commonly prepared in pharmacy practice and must meet stringent quality requirements to ensure safety, efficacy, and consistency. The United States Pharmacopeia (USP <1163>) emphasizes the importance of validated compounding procedures, raw material verification, in-process controls, and final product testing to ensure product quality. Similarly, the European Pharmacopoeia provides detailed requirements for semisolid dosage forms, including tests for content uniformity, microbial limits, and physicochemical properties (European Pharmacopoeia, 2023)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "3e172b6b-0bc7-4d8f-8948-9c0e526e3dc9"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Good Manufacturing Practice (GMP) guidelines established by the World Health Organization further highlight the importance of standardized procedures, hygiene control, and documentation in pharmaceutical compounding (WHO, 2022)."
+       }
+      ]
+     },
+     {
+      "type": "figure",
+      "attrs": {
+       "image": "fig2.jpg",
+       "alt": "Schematic diagram of the types of gels",
+       "width": 100
+      },
+      "content": [
+       {
+        "type": "figureCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "Schematic diagram: Types of gels (Adapted from Aulton & Taylor, 2022)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "7bfc60f9-59d5-4823-8bd0-6633bbd1fddc"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Key quality attributes of erythromycin gel formulations include pH, viscosity, drug content uniformity, microbiological purity, and stability. The pH must be compatible with both skin physiology and drug stability, while rheological properties must ensure appropriate spreadability and patient comfort. Additionally, microbiological stability and chemical integrity are essential for ensuring product safety and therapeutic efficacy throughout the shelf life of the formulation (Aulton & Taylor, 2022; Platon et al., 2022)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "fc4c312b-5f72-468f-b322-581e75e3a831"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In this context, the present study focuses on the formulation and comprehensive evaluation of a 2% erythromycin gel prepared under magistral conditions. The study aims to assess its physicochemical characteristics, validate an HPLC analytical method for drug quantification, evaluate microbiological quality, and determine short-term stability under controlled storage conditions."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "44cb8978-3794-4c9e-aef4-0024e1e648d5"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The study focuses on the master preparation of a topical erythromycin gel, integrating pharmaceutical formulation principles and complying with current quality assurance requirements. The primary objective is to develop a stable, homogeneous and therapeutically effective semi-solid formulation suitable for extemporaneous mixing."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "82eb09b3-e936-44aa-9229-e150b134ebf9"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In addition, the study aims to describe the preparation procedure and evaluate strategies to improve the stability and therapeutic performance of the formulation through optimization of formulation parameters. The quality of the developed formulation was confirmed through appropriate quality control methods, including physicochemical, analytical, microbiological and stability testing."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "methods",
+   "heading": "Materials and methods",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "d16ae772-c68b-4f2f-ae7e-0f8506cad844",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Materials"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "65487c1e-97da-42db-8604-ff32aa20ce8f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Erythromycin (purity ≥ 99%) was used as the active pharmaceutical ingredient. Carbopol 940 (0.5–1.0% w/w) served as a gelling agent. Propylene glycol or glycerol and 70% ethanol (Aethanol dilutum 70%) were used as solvents. Triethanolamine (TEA) was employed as a neutralizing agent."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "e252a424-2956-4576-ae8b-a5d05daf814d"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "All materials were of pharmacopeial grade (USP/NF or equivalent) and used without further purification."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "26268a62-b01b-4b27-87dd-dff2e83aa7d1",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Preparation of erythromycin lotion"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2fdd7081-cb3a-4017-997a-faf088a54067"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Erythromycin lotion was prepared by dissolving 20 g of erythromycin in a mixture of 180 g of propylene glycol (or glycerol) and 800 g of 70% ethanol. The mixture was continuously stirred until complete dissolution of the active substance was achieved."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "9c694471-dba6-4148-b99b-b604e300df4b",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Preparation of erythromycin gel"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "1dcbb703-8199-406c-85b6-75801cf58dbf"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The gel formulation (per 100 g) consisted of erythromycin lotion (100 g), Carbopol® 940 (1.1 g), and triethanolamine (2 g)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "4587eee3-611f-40b1-8343-2e8113f79246"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Carbopol 940 was accurately weighed and transferred into a mortar. Triethanolamine was added, followed by the gradual incorporation of erythromycin lotion under continuous trituration to ensure uniform dispersion. Additional TEA was added, if necessary, to adjust the pH and facilitate gel formation. The prepared gel was allowed to hydrate overnight at room temperature."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "2752ddb9-b20b-48ec-a133-235fd16f9883",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Packaging"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "d0544177-b617-425f-9be1-cb0fbeffb903"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The prepared gel was transferred into white plastic containers and stored under appropriate conditions, protected from light."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "3a51f5a2-3f41-4b7b-8a35-5f06773b0773",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Post-formulation evaluation"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2e5c9c0d-f604-4d7d-bfd8-59a904b4a14d"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "All formulations were evaluated in accordance with pharmacopeial requirements, and all procedures were appropriately documented."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "1b2dbfd3-0b33-4de0-8c40-b064716e85ef"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Organoleptic and physical evaluation",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "62b07487-c6b7-4af9-ac4f-1a831deb70c4"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The gels were visually inspected for color, clarity, and overall appearance. The following parameters were evaluated:"
+       }
+      ]
+     },
+     {
+      "type": "bulletList",
+      "content": [
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "attrs": {
+           "id": "3167d92b-3dbf-4cf0-a359-cb3f5c3112fb"
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Homogeneity (visual inspection after settling)"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "attrs": {
+           "id": "85c64676-0abf-44b0-85fc-0cdd6c8e6fb3"
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Grittiness and presence of lumps (visual and microscopic evaluation)"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "attrs": {
+           "id": "f64a8e97-66dd-4acb-bb53-fdec8c2d767f"
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Clarity (clear or turbid)"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "listItem",
+        "content": [
+         {
+          "type": "paragraph",
+          "attrs": {
+           "id": "77438d41-089b-4e39-a168-442262039b80"
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Phase separation"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "fcfa744e-d42b-4a77-8718-8c8217d79083"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "pH determination",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2de092f2-f9d9-442a-a87c-39fc5d7e4697"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The pH was measured using a calibrated digital pH meter. One gram of gel was dispersed in 100 mL of distilled water and allowed to stand for 2 h. The electrode was immersed in the sample solution for 10 min prior to measurement at room temperature. Measurements were performed in triplicate at different time intervals (during preparation, after 14 days, 1 month, and 2 months), and mean values were calculated."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "129fcc0f-abd8-45a4-a6a4-f9c6144d61b6"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Drug content determination (HPLC assay)",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "653417ed-8dbf-44ba-9df6-70ec52c64689"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Erythromycin identification and assay were performed using a validated HPLC method in accordance with the European Pharmacopoeia."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "8b52dc27-964b-4f70-a018-fd797b14a482"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Sample preparation:"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "ae62fe0c-535f-4daf-878c-55bfcbf958b6"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "One gram of gel (equivalent to approximately 20 mg of erythromycin) was dissolved in 50 mL of methanol, sonicated for 15 min, and shaken for an additional 15 min. The solution was diluted with pH 7 buffer and filtered through filter paper followed by a 0.45 μm PVDF membrane filter into HPLC vials."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "193f6ed2-b6bd-4832-8991-374b6a6160e3"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Standard solutions:"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "197dcb5e-8bd5-4f4e-ac21-218f5e9b169d"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Prepared under light-protected conditions in the concentration range of 0.1–0.5 mg/mL."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "55a0320f-e995-460d-bb39-595d04a49837"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Assay Calculation:"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "1e9151c1-c5b9-47d8-9916-cc3d24bc47be"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "% Erythromycin = ("
+       },
+       {
+        "type": "text",
+        "text": "A",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "sample",
+        "marks": [
+         {
+          "type": "subscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " / "
+       },
+       {
+        "type": "text",
+        "text": "A",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "standard",
+        "marks": [
+         {
+          "type": "subscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ") × ("
+       },
+       {
+        "type": "text",
+        "text": "m",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "standard",
+        "marks": [
+         {
+          "type": "subscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " / "
+       },
+       {
+        "type": "text",
+        "text": "m",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "sample",
+        "marks": [
+         {
+          "type": "subscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ") × ("
+       },
+       {
+        "type": "text",
+        "text": "F",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "std",
+        "marks": [
+         {
+          "type": "subscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " / "
+       },
+       {
+        "type": "text",
+        "text": "F",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "API",
+        "marks": [
+         {
+          "type": "subscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ") × 100"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "aff5ddc5-4afd-4694-b211-d6feb9e6d3ae"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "where "
+       },
+       {
+        "type": "text",
+        "text": "A",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " represents the peak area, "
+       },
+       {
+        "type": "text",
+        "text": "m",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " the mass, "
+       },
+       {
+        "type": "text",
+        "text": "F",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "std",
+        "marks": [
+         {
+          "type": "subscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " = 0.93, and "
+       },
+       {
+        "type": "text",
+        "text": "F",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "API",
+        "marks": [
+         {
+          "type": "subscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " = 0.9628."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "dece17bb-ae5d-4481-80c2-289004c5469e"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Analytical yield testing",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "e0dcdee3-c917-41d5-bb4e-894e86c06a8f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Five concentration levels corresponding to 80%, 100%, and 120% of the nominal content were prepared. The acceptance criterion was 90–110% of the declared content."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "4687eeed-00d3-40d0-818d-2a8789a4806d",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Microbiological evaluation"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "77d4bd1e-d8ec-488c-8154-bc584bdd28e7"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Microbiological quality was assessed according to pharmacopeial requirements. The absence of "
+       },
+       {
+        "type": "text",
+        "text": "Staphylococcus aureus",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ", "
+       },
+       {
+        "type": "text",
+        "text": "Pseudomonas aeruginosa",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ", and "
+       },
+       {
+        "type": "text",
+        "text": "Candida albicans",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " was confirmed. Where applicable, antimicrobial effectiveness testing was performed."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "eee87f17-9fa1-4f56-810c-de447be7f081",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Stability and Quality Considerations"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "cc20521a-8afb-4579-9eb3-051406068ff0"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The gels were required to be homogeneous, physically and chemically stable, and suitable for topical application."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "d90111ed-8330-4cec-b388-8ed4aa1257d3"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Beyond-use dating (BUD) was assigned as follows: 14 days under refrigerated conditions for water-containing gels and 30 days at room temperature."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "3e41d005-3e3a-48b4-b3b9-35c8e8969ef1"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "All compounding procedures, formulation steps, and quality control processes were performed in accordance with established pharmacopeial guidelines."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "results",
+   "heading": "Results and discussion",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2ef158a8-8158-497c-9872-31523f7ba1aa"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The prepared erythromycin gel was evaluated with respect to its physical characteristics, physicochemical properties, chemical assay using HPLC, microbiological quality, and stability under storage conditions. The obtained results are summarized below."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "bbdf67ab-d849-4e17-8b9d-7865f2dd4f0b",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Description of the gel"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "74528b6c-286f-4bde-8ad0-b522cff7fc4c"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The gel was white to slightly yellow in color and exhibited a homogeneous appearance, with no visible particles and no detectable off-odor."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "8cf6a595-6c55-48b4-9ff2-ea9ae4943127"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "When applied on a glass plate, the formulation demonstrated good homogeneity, with no evidence of grittiness or phase separation."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "f1d2d70e-7998-4338-9515-36ec5494ecb0",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Physical properties"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "d6953706-c3fb-493b-8d0f-961bc1cdd6cd"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The pH value of the erythromycin gel was 7.26, while the placebo gel exhibited a pH of 6.29. The density of the formulation was determined to be 0.914 g/cm"
+       },
+       {
+        "type": "text",
+        "text": "3",
+        "marks": [
+         {
+          "type": "superscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " at 25°C using a pycnometer."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "bbbca3d1-706e-4cd0-8b70-ea9b01b654e7",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Chemical analysis (HPLC)"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "11fdd9da-c718-4c74-a8d9-dd8184e3b665"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Method validation",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "e96ed63d-1121-4124-baf4-1d3f1197799c"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Linearity:",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " the linearity of the HPLC method for erythromycin determination was evaluated over a concentration range of 0.094–0.470 mg/mL using standard solutions."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "94ad9f9a-21ef-43ca-a4ae-b1b1053239f2"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "A linear relationship between peak area and erythromycin concentration was observed across the investigated range. Mean peak areas were 100,764.67; 190,867.00; 240,762.67; 277,434.67; and 468,599.33, respectively."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "1e4da6a1-7504-403b-93b3-cf646e48787b"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The method demonstrated good linearity with a slope of 976,728 and an intercept of 7,792.1. The response factor was 1,018,213.95, with a standard deviation of 33,791.00 and an RSD of 3.32%, indicating acceptable repeatability and suitability for quantitative analysis."
+       }
+      ]
+     },
+     {
+      "type": "figure",
+      "attrs": {
+       "image": "fig3.png",
+       "alt": "Linearity plot of peak area against erythromycin concentration",
+       "width": 75
+      },
+      "content": [
+       {
+        "type": "figureCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "The linearity test of the HPLC method for erythromycin determination."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "6c0fa972-e8f7-4ea8-b4ca-882d0682eec9"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The calculated average response factor was 1,018,213.95 with a standard deviation (s) of 33,791.00 and a relative standard deviation (RSD) of 3.32%, indicating good repeatability of the method."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "98072171-6bdd-4e58-ba0b-494da59818ab"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The obtained results confirm that the method is linear within the tested concentration range and suitable for quantitative analysis of erythromycin in the gel formulation."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "797a4e98-9632-4c40-8a67-64073e0b7bdf"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Accuracy (Recovery study)",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ": the accuracy of the HPLC method for erythromycin determination was evaluated using the standard addition (spiked placebo) method at three concentration levels corresponding to 80%, 100%, and 120% of the nominal concentration, each analyzed in triplicate."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a8c9c23a-71b5-4de3-91b7-5a2cbcfbcd42"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The mean recovery values for the three levels ranged between 98.53% and 100.94%, indicating good accuracy of the analytical method."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "bf5b943c-b808-4efe-accd-c5a1b0cb3458"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "At the 80% level, the average recovery was 98.53% with a relative standard deviation (RSD) of 0.18%, demonstrating high precision at low concentration levels. At the 100% level, the recovery was 100.94% (RSD = 0.40%), while at the 120% level, the recovery was 100.93% with very low variability (RSD = 0.01%)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "69285de9-49a6-4945-9157-010d274e574e"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The overall mean recovery was 100.13% with a standard deviation of 1.26% and RSD of 1.26%, confirming that the method is accurate, reliable, and free from significant matrix interference from the gel base."
+       }
+      ]
+     },
+     {
+      "type": "figure",
+      "attrs": {
+       "image": "fig4.png",
+       "alt": "Recovery plot of obtained against spiked erythromycin concentration",
+       "width": 75
+      },
+      "content": [
+       {
+        "type": "figureCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "The recovery study of the HPLC method for erythromycin determination."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "4a5bfc45-b595-490c-8b55-9f2858fbf9d5"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The obtained results indicate that the excipients used in the formulation do not interfere with the quantification of erythromycin, and the method is suitable for routine assay of the drug in the semisolid dosage form."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "111618f4-d4f1-43f8-b676-1806f2f2bbaf",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Chemical Analysis (HPLC Assay)"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "cdaa48b5-4485-4cca-8cde-e21b122b3261"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The HPLC chromatogram of the erythromycin gel (Figure 5) showed a well-defined peak at a retention time of approximately 3.81 min, corresponding to erythromycin and matching the reference standard."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "d7a260f2-23fc-4f45-951a-dd1ce663e63d"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The erythromycin content in the gel was found to be within 90–110% of the nominal 2% concentration, demonstrating adequate uniformity of drug distribution."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "91a993cc-f694-4337-b374-96a3b9e8e6f2"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Analytical yield testing across different concentration levels (80%, 100%, and 120%) confirmed that all values were within acceptable limits, indicating good accuracy and reliability of the analytical method."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "4bebf463-dc25-46ef-8a7f-8f79812275d3"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The chromatographic system demonstrated suitable performance, with a tailing factor of approximately 1.08 and an adequate number of theoretical plates (N ≈ 633)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "c5628e75-87a5-43cd-a7d6-3ca0c973e168"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The HPLC chromatogram of the erythromycin gel is presented in Fig. 5. A well-defined peak corresponding to erythromycin was observed at a retention time of approximately 3.81 min, which matches the retention time of the reference standard, confirming the identity of the active substance."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "356df8fe-5014-4c41-98ff-3a2724b40373"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The assay results demonstrated that the erythromycin content in the gel was within 90–110% of the nominal 2% concentration, indicating uniform distribution of the active ingredient within the formulation."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "65d5ff7e-dd2a-4155-9d54-18fba0d3744e"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Analytical yield testing showed that all tested concentrations (80%, 100%, and 120%) were within acceptable limits, confirming the accuracy and reliability of the analytical method."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "6cc3d404-dab7-46b1-b006-94633c259e47"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The chromatogram exhibited good peak symmetry (tailing factor ≈ 1.08) and an adequate number of theoretical plates (N ≈ 633), indicating satisfactory system performance and method suitability."
+       }
+      ]
+     },
+     {
+      "type": "figure",
+      "attrs": {
+       "image": "fig5.jpg",
+       "alt": "HPLC chromatogram of the erythromycin gel",
+       "width": 75
+      },
+      "content": [
+       {
+        "type": "figureCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "HPLC chromatogram of erythromycin gel (2%) showing the characteristic peak at retention time ≈ 3.81 min."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "e73ed465-2750-4a66-89cf-74145f9e4912",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Microbiological Testing"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "5ffc26fb-5340-4896-8e4e-84444c3116d5"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The microbiological quality of the prepared erythromycin gel (2%) complied with the requirements of the European Pharmacopoeia for topical pharmaceutical preparations."
+       }
+      ]
+     },
+     {
+      "type": "tableBlock",
+      "attrs": {
+       "id": "03bc5957-8828-4ea9-bb4f-5c148efec316"
+      },
+      "content": [
+       {
+        "type": "tableCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "Microbiological analysis results"
+         }
+        ]
+       },
+       {
+        "type": "table",
+        "content": [
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "dd77c93d-0d82-4308-833a-d7a7e09d9016"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Parameter and Reference Method"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "73cc6b2c-dc93-48ab-b2fd-457ff557b666"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Reference criterion"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "bb1bbe58-a8e7-463a-b359-ab37e12d6c1e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Limit"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "34f22931-46bd-4032-a60d-2a95554c2c5f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Result"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "e0dd0f25-7206-4b47-8d0a-16e8702bed4e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Total Aerobic Microbial Count (Ph. Eur. 8.0, 2.6.12)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f1d2b84a-efb4-458e-9491-e103c1df03b3"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Ph. Eur. 5.1.4"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "2a490304-9dd1-4103-8441-c136f8983733"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "≤ 10"
+               },
+               {
+                "type": "text",
+                "text": "3",
+                "marks": [
+                 {
+                  "type": "superscript"
+                 }
+                ]
+               },
+               {
+                "type": "text",
+                "text": " CFU/ml"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "8d5c187d-9693-4513-8882-e8d50473e8cb"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "< 10 CFU/ml"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "94cf49eb-0570-43c2-8bad-35f4457d60df"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Total Combined Yeast and Mould Count (Ph. Eur. 8.0, 2.6.12)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "72b12ffb-b0ac-4a33-8d07-1257dc152df4"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Ph. Eur. 5.1.4"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "e1c0a1ac-9236-420d-a8d9-02d16083c73e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "≤ 10"
+               },
+               {
+                "type": "text",
+                "text": "2",
+                "marks": [
+                 {
+                  "type": "superscript"
+                 }
+                ]
+               },
+               {
+                "type": "text",
+                "text": " CFU/ml"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "39cc4cd4-2716-4b00-8d57-ff43c3646c7b"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "< 10 CFU/ml"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "aaebcffe-4ba5-4eab-80bb-897b56143f49"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Absence of "
+               },
+               {
+                "type": "text",
+                "text": "Staphylococcus aureus",
+                "marks": [
+                 {
+                  "type": "italic"
+                 }
+                ]
+               },
+               {
+                "type": "text",
+                "text": " (Ph. Eur. 8.0, 2.6.13)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "6d35e4ac-1412-47af-957b-92ed621027cf"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Ph. Eur. 5.1.4"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "91c6cff0-61b4-4007-a9fc-b93a27206aec"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Absent in 1 ml"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "5686b028-50ed-4faa-a241-44c72e8c2d49"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Absent in 1 ml"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "a1752c64-2680-4192-8935-a835eae0bf7f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Absence of "
+               },
+               {
+                "type": "text",
+                "text": "Pseudomonas aeruginosa",
+                "marks": [
+                 {
+                  "type": "italic"
+                 }
+                ]
+               },
+               {
+                "type": "text",
+                "text": " (Ph. Eur. 8.0, 2.6.13)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d130c909-8e35-403d-b1b0-da47f1f1cf99"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Ph. Eur. 5.1.4"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "25e2423f-413b-4ddd-b29b-3511b879747f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Absent in 1 ml"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d02a9a4b-538f-4904-98b5-5f3bedb8cd1e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Absent in 1 ml"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "beb0e85e-2e6f-4ba3-9cde-bd2250f41f6f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The total aerobic microbial count (TAMC) was found to be below 10 CFU/mL, which is significantly lower than the acceptable limit (≤ 10"
+       },
+       {
+        "type": "text",
+        "text": "3",
+        "marks": [
+         {
+          "type": "superscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " CFU/mL)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "9b63d18b-b9ff-4e03-898e-856cb607ba49"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Similarly, the total combined yeast and mould count (TYMC) was below 10 CFU/mL, meeting the specified limit of ≤ 10"
+       },
+       {
+        "type": "text",
+        "text": "2",
+        "marks": [
+         {
+          "type": "superscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " CFU/mL."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2fac8bfb-97ae-4905-9f73-5903a61adc7a"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "No presence of "
+       },
+       {
+        "type": "text",
+        "text": "Staphylococcus aureus",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " or "
+       },
+       {
+        "type": "text",
+        "text": "Pseudomonas aeruginosa",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " was detected in 1 mL of the sample, confirming compliance with microbiological purity requirements."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "b42c219e-aa5e-47d5-be59-353069d0d8d8"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "These results indicate that the formulated gel is microbiologically stable and suitable for topical application within the assigned storage conditions and beyond-use period."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "41e63815-b9d9-4701-bbf1-45e3ac65a5a9",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Stability study of content"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "89a2b100-5ab4-499c-878e-b57425315bfb"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The gel remained physically and chemically stable over 28 days at room temperature under light exposure."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "0a5413a5-7617-4947-ba86-fec74fb40857"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "A gradual decrease in erythromycin content was observed as presented in the Table 2"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "db5bf10d-7ce7-47b6-8002-5235086a197d"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Day 0: 19.59 mg/g"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "3d298c0c-9892-461c-ae43-faaa0d025062"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Day 7: 19.04 mg/g (−2.84%)"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "21c5db6a-7573-4dff-98b8-da973257e348"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Day 14: 18.69 mg/g (−4.64%)"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "02729b05-9377-47c2-85c2-8efcd8deb186"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Day 28: 18.11 mg/g (−7.58%)"
+       }
+      ]
+     },
+     {
+      "type": "tableBlock",
+      "attrs": {
+       "id": "27485def-8e1c-4f76-9aea-9c9a9a173e18"
+      },
+      "content": [
+       {
+        "type": "tableCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "Stability of 2% Erythromycin Gel in the period of 28 days"
+         }
+        ]
+       },
+       {
+        "type": "table",
+        "content": [
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "6ed95efd-0f97-4ab2-a34d-98baefe76984"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Day"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "49d99d2d-810f-4e80-8daa-97c040a7c8dc"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "STD"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "1642f73d-8336-4df0-ae2a-4140a853e573"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Replicate"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "33576d5c-3613-430e-b5a5-fc9433d35b82"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "MG Erythromycin/g GEL"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "8be2b2c5-8b3c-49bd-81d6-e7544d7736dd"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "% CONTENT"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d0d8475e-ce1f-4222-b563-bb8ae0bfb42e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "AVG MG/G"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ce4e5d17-bdf5-4d2d-bcb8-8c035f459dfb"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "AVG %"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "1bc27a75-ed00-42fb-a5f4-913064ea3051"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "0"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 2,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "2d5d3b97-6380-47f5-a57c-6e6dbb26b969"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Std1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "9d65e25d-131d-422d-b114-4d3b1095a36f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d1565132-a6b3-4c49-ab94-0e0149a590fc"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "19.701"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "7e5cc675-4d98-41d1-8963-4f9780052d0f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "98.50"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "cc8e7e07-d502-424e-9960-0bf959fab432"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "19.59"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "6a0ebb75-a571-4aed-af03-31a7a2e5bce9"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "97.96"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "bd123edd-7c58-412c-a585-95a982541054"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "4d5f124e-3cbe-4924-b5b0-be69647e2e4e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "19.505"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "caa2d163-e392-445b-806f-abc4e57a30fc"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "97.53"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 2,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ae282c9f-6b12-4fb7-be69-6c360ea1594c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Std2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "08e57658-6790-425f-aadc-a5c20bbd1b11"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "e86aa1d0-90dd-45bd-b25c-1aef2323046c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "19.680"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "eb6f97ac-9ec2-4561-8c03-6ebd6134d11c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "98.40"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "665e59f6-6105-4d7d-b953-28ae7438078e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ff94f0c1-16be-4c8d-8fa5-a159478d2d9c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "19.485"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "9569d1bc-65a8-495d-b862-10da10a5070d"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "97.43"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "bfa76f55-cd01-4a8c-9bdd-816281465365"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "7"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 2,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ba49078f-b9eb-4d21-b8d2-8341b0580721"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Std1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "5d0a7e6a-38b5-44d2-a23c-9c7d3517caed"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "273bddaa-fd62-43c7-afc3-5c8d48c63d5a"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "19.081"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "cb2edd17-157f-429c-bfb9-e01a0bb274f2"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "95.40"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "cc88f486-9236-4169-8604-e5875f83e812"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "19.04"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "880a955a-3277-4983-ae78-21a6633fb4a4"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "95.18"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "75758913-fcdb-472d-8e54-e248eb9c2b28"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d8919faa-bde0-49d5-94e3-7c67082d032b"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "19.066"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "bd20f50d-c2b2-4b9d-8589-222a5f95d264"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "95.33"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 2,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "806501c0-2e4c-4d5f-ab88-6327a722f6a7"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Std2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "eb602227-9c8e-4f16-a6f4-0edfdd8beb77"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "dd97cedd-615c-4040-a71f-dfcd927fd0a6"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "19.006"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "80b917c0-b048-4c30-a3d8-d290991abdec"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "95.03"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "543a4f2b-b544-4cca-8461-76213896b23d"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "820d67cc-d8a9-4f56-882b-78b7f3de6705"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.991"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c70fefed-5daf-4049-85e6-cd79abc5c664"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "94.96"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "561d1e41-bfcb-4ed3-8493-9067d64daa41"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "14"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 2,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "63f35ba9-eb91-4861-9627-a6739cd3fa7d"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Std1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "535a125d-0df7-4057-a762-9b840a0f4ec6"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "27712303-b3a1-4f97-91bf-d51f7bcfebca"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.589"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "094a983f-b78e-4ce5-b636-bf68fdc09c45"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "92.95"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "58cecf5d-5c56-49e2-b298-f9f19506b368"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.69"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "be7c007f-8716-461d-9d3f-b580ad3541ef"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "93.47"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f39d23d8-8f61-404b-8ef8-5895b970d5d5"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "428f4b89-c175-43f5-b46f-15b995ee97fd"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.787"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "8c2f0554-fbca-4b7b-9694-e0c8bdf485e2"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "93.94"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 2,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ea3ca9d9-3076-4a53-9ee0-2e45841819c0"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Std2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "bffc0985-ecbb-4cb2-a7a6-7345c9cf23a9"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f56e5723-7446-4a16-a2ff-7c5ef004f134"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.599"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "7bd611c9-bbd6-4cb6-ac39-7f3ea406fe73"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "93.00"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f87970d8-abab-45e7-a25c-8942fde72379"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "265ed59f-f810-4d08-89cf-0308d5f0f868"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.797"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "a151521f-53c1-4505-8533-dd4bae1a4d8e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "93.99"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "81b72895-5bab-47cd-a2ec-7fe235044e48"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "28"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 2,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "874e307c-0d91-47de-bd4b-7e31549d1f14"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Std1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c18ac697-1adc-450a-bce7-d9af26398bad"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "42b31b65-d876-48b3-9d67-bbb54df64cbe"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.144"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "a7148cb4-2af2-4998-b679-67b428e1e7c8"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "90.72"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ad3c6501-c3aa-4d93-9503-ed4c17139d9f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.11"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 4,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "99ce58e9-e6ed-4f92-8c89-79e2b42f41f1"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "90.56"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "0a04aa72-2520-4848-8c65-13124c596a55"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "89572c8e-d5c4-4370-b3c3-e0a14bac895a"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.182"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "2d512504-24e2-4740-9b0b-480733bac22e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "90.91"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 2,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "6bbed363-715a-4ece-9a39-0d145c6d602f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Std2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "6bbd04ea-6b38-452c-a052-5439259e4418"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c10f390b-6585-482c-a12c-2505161188e4"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.043"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "b716dae2-c181-437e-8c8e-dfc8bf26a1b0"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "90.22"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "29406290-00ad-4157-94db-429551e66433"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "18dd4410-ce56-4347-bd39-23bba0450651"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.081"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f2b0b88a-3493-4766-9b47-8bed084d2394"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "90.41"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "28e76aee-1a6e-4717-8ec8-e08fcc183418"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Good agreement between replicate measurements confirmed reproducibility of the analytical method. The observed trend indicates a slow, time-dependent reduction in active substance content over the study period."
+       }
+      ]
+     },
+     {
+      "type": "figure",
+      "attrs": {
+       "image": "fig6.png",
+       "alt": "Average erythromycin content of the gel over 28 days",
+       "width": 75
+      },
+      "content": [
+       {
+        "type": "figureCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "Stability of 2% Erythromycin gel in the period of 28 days."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "16a4ac81-4a47-4680-9584-dbe5aa7b2dcd"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "From the Fig. 6 we can see that measurements from Std1 and Std2 are very close, showing good reproducibility. The average values show a gradual decrease over time, from 19.59 mg/g on day 0 to 18.11 mg/g on day 28."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "045aa759-7ce9-44fd-8f9f-64aa87ca5dbe"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "These obtained measurements suggests a slow decline (possibly degradation or consumption) of whatever is being measured. Calculating percent change from day 0 to later 28 days showed shows a steady decline over the 28-day period:"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "18641fba-2754-4e82-9ee3-512b86f8eabf"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Day 7: (19.04−19.59)/19.59) × 100 ≈ −2.84%"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "23816aba-56ab-4f0b-bcd3-80f5fade1644"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Day 14: (18.69−19.59)/19.59) × 100 ≈ −4.64%"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2c3e4a19-3bf0-455f-9cc0-35258612b278"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Day 28: (18.11−19.59)/19.59) × 100 ≈ −7.58%"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "121bb81a-3ba7-45d8-a199-065b0b842bee"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The developed erythromycin gel (2%) was successfully formulated and evaluated with respect to its physicochemical properties, chemical composition, microbiological quality, and stability profile. Overall, the results indicate that the formulation is of acceptable quality for topical application and that the analytical methods employed are reliable for routine quality control. These findings are in agreement with previous studies emphasizing the importance of comprehensive evaluation of semisolid formulations to ensure their safety, efficacy, and quality (Aulton & Taylor, 2022; Platon et al., 2022)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "65ec0051-4032-48e1-898c-bd5b0c5bb322"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The organoleptic characteristics confirmed a uniform, homogeneous gel with no visible particles or phase separation, indicating proper dispersion of the active pharmaceutical ingredient within the semisolid base. Such characteristics are essential for ensuring dose uniformity and patient acceptability and are consistent with the general requirements for topical gel formulations described in pharmaceutics literature (Aulton & Taylor, 2022). The absence of odor and the consistent appearance further suggest good compatibility between erythromycin and the selected excipients, which is critical for maintaining formulation stability (Ochiuz et al., 2017)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "08f87cef-3351-4c92-9fe0-c2477b42f2bb"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The pH values of both the erythromycin gel (7.26) and placebo (6.29) were within a range considered suitable for topical application, minimizing the risk of skin irritation. Maintenance of an appropriate pH is a key factor in semisolid formulations, as it influences both drug stability and skin compatibility (Aulton & Taylor, 2018). The slightly higher pH of the active formulation may be attributed to the physicochemical properties of erythromycin or its interaction with formulation components."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "5f9364b3-db50-4350-b59d-02e6d9e010a9"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The HPLC method used for erythromycin quantification demonstrated good linearity, accuracy, and repeatability, confirming its suitability for quantitative analysis. The recovery results, with values close to 100%, indicate that excipients present in the gel matrix did not interfere with the assay. These findings are consistent with previously reported analytical approaches for erythromycin formulations, where validated chromatographic methods are essential for reliable quality control (Platon et al., 2022)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2a29b2b8-b120-4399-af79-136a7a323645"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Chromatographic analysis showed a well-resolved erythromycin peak at approximately 3.81 min, with satisfactory system suitability parameters, including peak symmetry and an adequate number of theoretical plates. The assay results confirmed that the erythromycin content was within pharmacopeial limits (90–110% of label claim), demonstrating uniform drug distribution and consistency of the formulation. Similar results have been reported for topical erythromycin gels, where proper formulation design ensures uniformity and reproducible drug content (Sushmitha Rai et al., 2024; Zafar et al., 2022)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "d626fd8f-1a14-41b2-a7b9-1a1db5d8e1cf"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Microbiological testing confirmed that the formulation complies with European Pharmacopoeia requirements for topical preparations. The low total aerobic microbial count and absence of specified pathogens ("
+       },
+       {
+        "type": "text",
+        "text": "Staphylococcus aureus",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "and "
+       },
+       {
+        "type": "text",
+        "text": "Pseudomonas aeruginosa",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ") indicate that the formulation is microbiologically safe and suitable for dermal application. These findings are in accordance with pharmacopeial guidelines and highlight the importance of microbiological quality in semisolid dosage forms (European Pharmacopoeia, 2023)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "5f048b17-6912-47a5-9080-fd009b3f8d3c"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The stability study demonstrated a gradual decrease in erythromycin content over 28 days; however, the observed reduction remained within acceptable limits for the tested period. This behavior is consistent with previously reported stability challenges associated with erythromycin, which is known to undergo degradation under certain environmental conditions (Vandenbossche et al., 1991; Vermeulen et al., 1999). The reproducibility of measurements confirmed analytical consistency, while the observed trend suggests slow degradation over time. These findings emphasize the importance of optimizing formulation parameters and storage conditions to ensure prolonged stability."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "81121762-b6db-4b63-9452-330ab2467b38"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Overall, the combined physicochemical, analytical, microbiological, and stability results confirm that the developed erythromycin gel is of acceptable quality, with satisfactory performance characteristics and suitable stability for short-term storage under ambient conditions. The results are consistent with current literature on erythromycin topical formulations and support the applicability of the developed formulation for extemporaneous pharmaceutical use."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "conclusion",
+   "heading": "Conclusion",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "5e667b5c-08ec-4d39-b928-0ded906ae140"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The 2% erythromycin gel was successfully formulated and evaluated, demonstrating satisfactory physicochemical properties, chemical quality, microbiological purity, and short-term stability. The formulation showed a homogeneous appearance, appropriate pH for topical application, and acceptable density."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "53b40cd2-d78b-4c46-9e60-e51b728acc83"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The validated HPLC method proved to be linear, accurate, and suitable for routine quantitative analysis of erythromycin in the gel formulation. Assay results confirmed uniform drug content within pharmacopeial limits, while system suitability parameters indicated reliable chromatographic performance."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a350d6ae-51ec-4a8b-833c-cd13616dd208"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Microbiological testing confirmed compliance with European Pharmacopoeia requirements, with no detection of specified pathogens and low total microbial counts, indicating good microbiological quality and safety for topical use."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "59d0f816-cba1-4b7c-84c1-d849804243e0"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The stability study indicated a gradual decrease in erythromycin content over 28 days; however, the formulation remained within acceptable limits throughout the study period, suggesting adequate short-term stability under the tested storage conditions."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "002c37d1-de82-44ab-b23a-69def0a0e53e"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Overall, the developed erythromycin gel represents a stable and reliable topical formulation with appropriate quality characteristics, while further long-term stability studies are recommended to fully establish its shelf life."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "acknowledgements": {
+  "type": "doc",
+  "content": [
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "a381d154-c5e4-4e85-b3e0-0152a8f112b5"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "The author wishes to express sincere gratitude to the team at Pharmacy Higija Pharm, Bitola, for their invaluable support and assistance, which facilitated the development and preparation of the formulation presented in this work."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "55e58dba-a933-44c9-8f4c-d867ff099489"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "The author also gratefully acknowledges Replek AD, Skopje, for conducting the quality control analyses and for contributing to the assurance of the quality and reliability of the prepared product."
+     }
+    ]
+   }
+  ]
+ },
+ "conflictOfInterest": "",
+ "funding": "",
+ "references": {
+  "type": "doc",
+  "content": [
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "2d998a6c-99ac-4f5b-805d-449c5e3acb9f"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Abdallah, M.H., Elghamry, H.A., Khalifa, N.E., Khojali, W.M.A., Khafagy, E.S., Shawky, S., El-Horany, H.E., El-Housiny, S., 2023. Development and optimization of erythromycin loaded transethosomes cinnamon oil based emulgel for antimicrobial efficiency. Gels 9(2), 137. https://doi.org/10.3390/gels9020137"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "10c6f20a-ebaf-426e-a28a-99c649bf4112"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Adamantidi, T., Panoutsopoulou, E., Stavrakoudi, E., Tzevelekou, P., Kokkinos, N.C., 2024. Industrial catalytic production process of erythromycin. Processes 12(7), 1533-1553."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "7b7d9254-e808-430a-a763-f6e5dcd436e7"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Aulton, M.E., 2002. Pharmaceutics: The science of dosage form design, second ed. Churchill Livingstone, Edinburgh. https://doi.org/10.3390/pr12071533"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "a24456b1-72e1-4e3c-8302-2585076529c3"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Bhuyan, M.M., Jeong, J.H., 2024. Gels/hydrogels in different devices/instruments – A review. Gels 10(9), 548. https://doi.org/10.3390/gels10090548"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "4de57029-10c5-4ebb-9cf4-9fe6cf7388fb"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Carls, A., Jedamzik, J., Witt, L., Hohmann, N., Burhenne, J., Mikus, G., 2014. Systemic exposure of topical erythromycin in comparison to oral administration and the effect on cytochrome P450 3A4 activity. Br. J. Clin. Pharmacol. 78(6), 1433-1440. https://doi.org/10.1111/bcp.12497"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "5f45094f-4844-4aee-9385-3a94fab20477"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Elsewedy, H.S., Alshehri, S., Alsammak, N.S., Abou Chahin, N.F., Alotaibi, M.S., Alshammari, R.A., Shehata, T.M., Aldhubiab, B., Soliman, W.E., 2024. Investigating topical delivery of erythromycin laden into lipid nanocarrier for enhancing the anti-bacterial activity. Saudi Pharm. J. 32(9), 102152. https://doi.org/10.1016/j.jsps.2024.102152"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "b5002c2a-0f33-4252-bae8-fb51fe7410da"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "European Pharmacopoeia, 2023a. General chapter 2.9.40. Uniformity of dosage units, eleventh ed. Council of Europe, Strasbourg."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "8d90e165-7fd3-4668-b458-7ff4623d1f82"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "European Pharmacopoeia, 2023b. Semisolid preparations for cutaneous application (01/2023:1327), eleventh ed. Council of Europe, Strasbourg."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "3d22bc40-52b0-4a24-8e60-7f45fda57a1a"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Kuzina, M.A., Kartsev, D.D., Stratonovich, A.V., Levkin, P.A., 2023. Organogels versus hydrogels: Advantages, challenges, and applications. Adv. Funct. Mater. 33, 2301421. https://doi.org/10.1002/adfm.202301421"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "58aee930-dc6a-46e6-9b3e-ccd7b9c33551"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Ochiuz, L., Creteanu, A., Hortolomei, M., Peptu, C.A., Stoleriu, I., Popa, M., Peptu, C., 2017. Development study of new topical formulations with erythromycin. J. Pharm. Pract. 10(3), 109-115. https://doi.org/10.37897/RJPhP.2017.3.1"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "01e7e2e3-b11c-4e91-bc63-3c9aff252329"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Platon, V.M., Dragoi, B., Marin, L., 2022. Erythromycin formulations – A journey to advanced drug delivery. Pharmaceutics 14(10), 2180. https://doi.org/10.3390/pharmaceutics14102180"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "a1729392-4552-444c-839d-a1214244682c"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Reynolds, R.V., Yeung, H., Cheng, C.E., Cook-Bolden, F., Desai, S.R., Druby, K.M., Freeman, E.E., Keri, J.E., Stein Gold, L.F., Tan, J.K.L., Tollefson, M.M., Weiss, J.S., Wu, P.A., Zaenglein, A.L., Han, J.M., Barbieri, J.S., 2024. Guidelines of care for the management of acne vulgaris. J. Am. Acad. Dermatol. 90(5), 1006.e1-1006.e30. https://doi.org/10.1016/j.jaad.2023.12.017"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "5122ca5d-d6ae-42eb-a064-ede4e8328d9e"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Sayyafan, M.S., Ramzi, M., Salmanpour, R., 2020. Clinical assessment of topical erythromycin gel with and without zinc acetate for treating mild-to-moderate acne vulgaris. J. Dermatolog. Treat. 31(7), 730-733. https://doi.org/10.1080/09546634.2019.1606394"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "24f3847a-2637-4f8f-b7b0-28b3df3a4f16"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Rai, S., Bhavyashree, T., Kamath, K.K., Shabaraya, A.R., 2024. Formulation and evaluation of erythromycin loaded ethosomal gel for the treatment of acne. Int. J. Pharm. Res. Appl. 9(3), 2083-2093. https://doi.org/10.35629/4494-090320832093"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "a2028a56-246f-4189-858c-0fbea1360edb"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Taylor, K.M.G., Aulton, M.E. (Eds.), 2022. Aulton’s pharmaceutics: The design and manufacture of medicines, sixth ed. Elsevier, Amsterdam."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "4656b57d-cc99-4529-881d-1baa3a68ce00"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "United States Pharmacopeial Convention, 2020. General chapter <1163> quality assurance in pharmaceutical compounding. In: USP 43–NF 38. United States Pharmacopeial Convention, Rockville."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "83662df8-db49-4efb-b121-ff95fe9889cc"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Vandenbossche, G.M.R., Vanhaecke, E., De Muynck, C., Remon, J.P., 1991. Stability of topical erythromycin formulations. Int. J. Pharm. 67(2), 195-199. https://doi.org/10.1016/0378-5173(91)90432-N"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "30c8a2c5-da20-4f78-b4b9-5112690ac6a2"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Vermeulen, B., Remon, J.P., Nelis, H., 1999. The formulation and stability of erythromycin-benzoyl peroxide in a topical gel. Int. J. Pharm. 178(1), 137-141. https://doi.org/10.1016/s0378-5173(98)00366-4"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "586d12df-b091-45c9-adc0-b30b998c6979"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Wang, E., Qi, Z., Cao, Y., Li, R., Wu, J., Tang, R., Gao, Y., Du, R., Liu, M., 2025. Gels as promising delivery systems: Physicochemical property characterization and recent applications. Pharmaceutics 17(2), 249. https://doi.org/10.3390/pharmaceutics17020249"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "23631a2d-5053-4446-bd71-11e651413192"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "World Health Organization, 2022. WHO good manufacturing practices for sterile pharmaceutical products (Annex 6). WHO Technical Report Series No. 1033. World Health Organization, Geneva."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "eac150da-2bf7-40e4-811f-663b78db8d9d"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Zafar, A., Imam, S.S., Yasir, M., Alruwaili, N.K., Alsaidan, O.A., Warsi, M.H., Ullah, S.N.M.N., Alshehri, S., Ghoneim, M.M., 2022. Preparation of NLCs-based topical erythromycin gel: In vitro characterization and antibacterial assessment. Gels 8(2), 116. https://doi.org/10.3390/gels8020116"
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": {
+   "type": "doc",
+   "content": [
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "1584ad4c-0ffc-4899-8504-b9b1dc172645"
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Формулација и евалуација на квалитет на магистрален топикален гел со еритромицин"
+      }
+     ]
+    }
+   ]
+  },
+  "abstract": {
+   "type": "doc",
+   "content": [
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "43415ee8-076f-4917-97b2-3ad150f164d0"
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Целта на оваа студија беше да се формулира и евалуира 2% гел со еритромицин, подготвен како магистрална полуцврста дозирана форма, да се проценат неговите физичко-хемиски својства, микробиолошкиот квалитет и стабилноста, и да се валидира HPLC метода за квантитативна анализа."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "867d97c8-d5f9-4d13-b70f-a7afdb0f0e51"
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Гелот со еритромицин беше подготвен со примена на стандардни постапки за изработка. Формулацијата беше евалуирана во однос на органолептичките својства, pH-вредноста, густината и хомогеноста. Хемиската анализа беше извршена со валидирана метода на високо-ефикасна течна хроматографија (ХПЛЦ), вклучувајќи проценка на линеарност и точност. Микробиолошкиот квалитет беше испитан согласно барањата на Европската фармакопеа. Стабилноста беше следена во период од 28 дена во услови на собна температура."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "fc909438-ffaf-4347-be5d-a7a1918a656d"
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Подготвениот гел покажа хомогена структура, прифатлив изглед и отсуство на фазна сепарација. pH-вредностите (7,26 за активниот гел и 6,29 за плацебо) беа во соодветен опсег за топикална примена. Валидираната ХПЛЦ метода покажа добра линеарност и точност, со вредности на поврат блиски до 100%. Содржината на еритромицин беше во рамките на фармакопејските граници (90–110% од декларираната концентрација). Микробиолошките испитувања потврдија усогласеност со регулаторните барања, без детекција на патогени микроорганизми. Студиите за стабилност покажаа постепено намалување на содржината на еритромицин во текот на 28 дена; сепак, сите вредности останаа во прифатливи граници."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "738bcd2f-5ee7-45ed-b7d8-c7917dcafe89"
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Развиениот гел со еритромицин покажа задоволителни физичко-хемиски, аналитички, микробиолошки и стабилносни карактеристики, што укажува на неговата соодветност како магистрална топикална формулација. Валидираната HPLC метода се покажа како сигурна за рутинска контрола на квалитет. Планирани се дополнителни долгорочни студии за стабилност со цел утврдување на рокот на употреба на формулацијата."
+      }
+     ]
+    }
+   ]
+  },
+  "keywords": []
+ }
+}

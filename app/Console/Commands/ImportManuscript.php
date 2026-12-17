@@ -25,7 +25,7 @@ class ImportManuscript extends Command
 {
     protected $signature = 'journal:import-manuscript
         {folder : Folder with content.json, meta.json and the figure images}
-        {--issue= : Issue slug, e.g. 73-1}
+        {--issue= : Issue slug, e.g. 73-1 (default: "issue" in meta.json)}
         {--editor= : E-mail of the admin the import is recorded under (default: the first admin)}
         {--publish : Publish it online at once (the PDF is made on the journal template)}
         {--no-pages : Publish without page numbers (early online, before the issue is paged)}
@@ -35,7 +35,9 @@ class ImportManuscript extends Command
 
     public function handle(ManuscriptImport $import, Publishing $publishing, PdfRenderer $renderer): int
     {
-        $issue = Issue::where('slug', (string) $this->option('issue'))->first();
+        $meta = json_decode((string) @file_get_contents(rtrim((string) $this->argument('folder'), '/').'/meta.json'), true);
+        $slug = (string) ($this->option('issue') ?: (is_array($meta) ? ($meta['issue'] ?? '') : ''));
+        $issue = Issue::where('slug', $slug)->first();
         $admin = $this->option('editor')
             ? User::where('email', (string) $this->option('editor'))->first()
             : User::withRole(Role::Admin)->active()->orderBy('id')->first();

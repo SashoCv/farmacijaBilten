@@ -154,4 +154,31 @@ class ManuscriptImportTest extends TestCase
 
         $this->assertSame(0, Manuscript::count());
     }
+
+    public function test_publish_imports_publishes_the_papers_in_the_project_once(): void
+    {
+        Storage::fake('journal');
+        Storage::fake('local');
+        Notification::fake();
+        User::factory()->admin()->create();
+        $this->fakeRenderer();
+
+        foreach (['72-1' => [72, 1, 2026], '73-1' => [73, 1, 2027]] as $slug => [$volume, $number, $year]) {
+            $issue = Issue::create(['slug' => $slug, 'volume' => $volume, 'kind' => 'issue', 'number' => $number, 'year' => $year, 'is_published' => false]);
+            Article::create(['issue_id' => $issue->id, 'number' => $slug === '72-1' ? '008' : '004', 'position' => 1, 'title' => 'Earlier', 'authors' => ['A. B.'], 'pdf' => 'x.pdf']);
+        }
+
+        $this->artisan('journal:publish-imports')->assertSuccessful();
+
+        $this->assertSame(
+            ['72_1_009', '73_1_005', '73_1_006'],
+            Article::where('title', '!=', 'Earlier')->orderBy('id')->get()->map(fn (Article $a) => basename($a->pdf, '.pdf'))->all(),
+        );
+        $this->assertSame(6, Manuscript::where('title', 'like', 'Formulation%')->sole()->images()->count());
+        $this->assertSame(0, Article::whereNotNull('doi')->where('title', '!=', 'Earlier')->count());
+
+        // Run again after the next deploy: nothing is published twice.
+        $this->artisan('journal:publish-imports')->expectsOutputToContain('Published: 0')->assertSuccessful();
+        $this->assertSame(3, Manuscript::count());
+    }
 }

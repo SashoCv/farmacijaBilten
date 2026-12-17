@@ -1,0 +1,2511 @@
+{
+ "schema": 1,
+ "title": {
+  "type": "doc",
+  "content": [
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "c03dd71f-acc7-41c3-8eb4-99350aa5769a"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Anti-Müllerian hormone as a marker of ovarian reserve: biological variability and factors influencing its interpretation"
+     }
+    ]
+   }
+  ]
+ },
+ "runningTitle": "Anti-Müllerian hormone as a marker of ovarian reserve",
+ "abstract": {
+  "type": "doc",
+  "content": [
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "22e2c12f-dadf-409c-8744-73af5e199716"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Anti-Müllerian hormone (AMH) is widely used as a biomarker of functional ovarian reserve. Its circulating concentration reflects the population of preantral and small antral follicles. Reproductive aging is the principal physiological factor associated with AMH decline, but concentrations vary considerably among women of similar age. This variability may be related to differences in anthropometric and metabolic characteristics, reproductive endocrine status, thyroid function, reproductive disorders, lifestyle factors, and analytical methodology. Findings on body mass index and obesity are mixed. Some studies report lower AMH concentrations in women with greater adiposity, while others find no independent association. Most studies in the field of reproductive endocrinology show that AMH and follicle-stimulating hormone provide complementary information on ovarian function. Associations with luteinizing hormone, estradiol, and prolactin are less consistent and appear to depend on reproductive phenotype. Furthermore, current evidence does not support a uniform independent relationship between thyroid function and circulating AMH. Polyendocrine metabolic ovarian syndrome (PMOS), formerly termed polycystic ovary syndrome (PCOS), represents a distinct endocrine and metabolic context in which altered follicular dynamics, metabolic abnormalities, and hormonal disturbances may substantially influence AMH concentrations and their interpretation. Biological variability, hormonal contraception, lifestyle characteristics, and differences among AMH assays further complicate comparison of results across individuals and studies. Understanding these sources of variability is essential for appropriate clinical interpretation of AMH and its use as a marker of ovarian reserve."
+     }
+    ]
+   }
+  ]
+ },
+ "keywords": [
+  "anti-Müllerian hormone",
+  "ovarian reserve",
+  "reproductive aging",
+  "endocrine variability",
+  "polyendocrine metabolic ovarian syndrome"
+ ],
+ "authors": [
+  {
+   "id": "au-1",
+   "givenName": "Ljubica",
+   "familyName": "Adzi-Andov",
+   "givenNameAlt": "Љубица",
+   "familyNameAlt": "Аџи-Андов",
+   "email": "bube.petrovska@yahoo.com",
+   "orcid": "",
+   "phone": "",
+   "affiliations": [
+    "af-1",
+    "af-2"
+   ],
+   "corresponding": true
+  },
+  {
+   "id": "au-2",
+   "givenName": "Stefan",
+   "familyName": "Petrovski",
+   "givenNameAlt": "Стефан",
+   "familyNameAlt": "Петровски",
+   "email": "",
+   "orcid": "",
+   "phone": "",
+   "affiliations": [
+    "af-1",
+    "af-3"
+   ],
+   "corresponding": false
+  },
+  {
+   "id": "au-3",
+   "givenName": "Lidija",
+   "familyName": "Petrovska",
+   "givenNameAlt": "Лидија",
+   "familyNameAlt": "Петровска",
+   "email": "",
+   "orcid": "",
+   "phone": "",
+   "affiliations": [
+    "af-1",
+    "af-3"
+   ],
+   "corresponding": false
+  }
+ ],
+ "affiliations": [
+  {
+   "id": "af-1",
+   "text": "Faculty of Medical Sciences, Goce Delcev University, Krste Misirkov 10-A, 2000 Shtip, Republic of North Macedonia",
+   "textAlt": "Факултет за медицински науки, Универзитет „Гоце Делчев“, ул. „Крсте Мисирков“ бр. 10-A, 2000 Штип, Република Северна Македонија"
+  },
+  {
+   "id": "af-2",
+   "text": "Private Hospital for Gynecology and Obstetrics Dr. Organdziski, Goce Delchev 85/A, 2000 Shtip, Republic of North Macedonia",
+   "textAlt": "Приватна болница за гинекологија и акушерство „Д-р Органџиски“, ул. „Гоце Делчев“ бр. 85/А, 2000 Штип, Република Северна Македонија"
+  },
+  {
+   "id": "af-3",
+   "text": "Clinical Hospital Shtip, Ljuben Ivanov 25, 2000 Shtip, Republic of North Macedonia",
+   "textAlt": "Клиничка болница Штип, ул. „Љубен Иванов“ бр. 25, 2000 Штип, Република Северна Македонија"
+  }
+ ],
+ "sections": [
+  {
+   "key": "introduction",
+   "heading": "Introduction",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "bb4ad2c0-825d-4aa7-b325-e44c3d5c84f1"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Granulosa cells in preantral and small antral follicles produce AMH, a member of the transforming growth factor-β glycoprotein superfamily. Because circulating AMH reflects the number of these growing follicles, it is widely used to assess functional ovarian reserve (Durlinger et al., 2002; La Marca and Volpe, 2006; Moolhuijsen and Visser, 2020)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "7aca4a58-8d52-4d4b-a639-44d8eec60ec3"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Compared with conventional reproductive hormones, AMH exhibits relatively limited menstrual-cycle variability, although measurable intra- and inter-cycle changes have been reported (Khodavirdilou et al., 2022; Moolhuijsen and Visser, 2020). This relative stability and the link with the growing follicular pool have contributed to the widespread use of AMH, particularly in the assessment of ovarian reserve and prediction of ovarian response to controlled ovarian stimulation (Moolhuijsen and Visser, 2020; Practice Committee of the American Society for Reproductive Medicine, 2020). However, AMH primarily reflects the quantitative component of ovarian reserve and should not be regarded as a direct measure of oocyte quality or natural fertility (Moolhuijsen and Visser, 2020; Practice Committee of the American Society for Reproductive Medicine, 2020; Steiner et al., 2017)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "95ae6310-e5a5-4d73-8f6f-279c7cbbf8cb"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Previous studies have reported considerable interindividual variability in circulating AMH concentrations. In addition to reproductive aging, anthropometric, metabolic, endocrine, reproductive, lifestyle, and methodological factors may contribute to this variability and influence its clinical interpretation (La Marca et al., 2013; Moolhuijsen and Visser, 2020). Polyendocrine metabolic ovarian syndrome (PMOS), formerly termed polycystic ovary syndrome (PCOS), represents a particularly relevant endocrine and metabolic context in which AMH concentrations and their interpretation may differ from those in women without the syndrome (Teede et al., 2026)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "e13b51cf-7d9c-46f3-bffa-19695218dfee"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Understanding these sources of variability is important for both clinical practice and research."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a1ffe6f4-96c6-411b-b0d0-1ce503956973"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "This narrative review summarizes current evidence on biological, endocrine, anthropometric, and analytical factors that contribute to variability in circulating AMH concentrations. It also discusses what this variability means for interpreting AMH as a marker of ovarian reserve."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-9b358ba9-7043-4912-a9ba-8102602ee2a6",
+   "heading": "Data source and literature search strategy",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "de3c67c7-909a-404b-9531-346c18ee354c"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "A structured literature search was performed using PubMed/MEDLINE to identify relevant studies addressing biological, endocrine, anthropometric, and methodological factors associated with circulating AMH concentrations in women. The search focused primarily on publications from January 2000 to August 2026, while earlier seminal publications were considered where relevant to AMH physiology and follicular development."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a4eaa662-9931-423d-90c9-870131ad9c16"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Priority was given to systematic reviews, meta-analyses, longitudinal studies, population-based investigations, clinical guidelines, and larger clinical studies. Reference lists of relevant publications were additionally screened to identify potentially relevant studies not retrieved through the primary search."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "0ca36038-3e77-44cb-94f3-97a17e04ee1e"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Because of the narrative nature of this review and substantial heterogeneity in study populations, reproductive characteristics, AMH assays, exposures, and reported outcomes, no formal quantitative synthesis was performed."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-daa250fd-eebc-4278-ac1b-315c06d550a8",
+   "heading": "AMH and reproductive aging",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "6d2f6929-3dbc-47e9-8acd-837cb14fe484"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Reproductive aging is especially significant for the interpretation of circulating AMH. Because AMH is predominantly produced by granulosa cells of preantral and small antral follicles, progressive depletion of the ovarian follicular pool is accompanied by declining circulating concentrations (Durlinger et al., 2002; La Marca and Volpe, 2006; Moolhuijsen and Visser, 2020)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "8fb0fdf8-7de1-4462-b15e-7bfb21962b30"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In population-based models, AMH concentrations peak at about age 25 and then fall as menopause approaches (Kelsey et al., 2011). Studies that established age-specific nomograms and reference intervals also show that expected concentrations differ substantially across reproductive age groups (Hao et al., 2022; Ji et al., 2022; Lie Fong et al., 2012)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2347dd38-4929-47ce-869f-78a0611b6c3a"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Importantly, chronological age explains only part of the interindividual variability in circulating AMH. Women of similar age may have substantially different AMH concentrations, reflecting differences in the functional follicular pool and other biological influences (Kelsey et al., 2011; Lie Fong et al., 2012)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "0a939133-4aac-47d2-8bee-a399a5cedb68"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Chronological age and AMH should therefore be regarded as complementary rather than interchangeable indicators of reproductive aging. Age incorporates both quantitative and qualitative reproductive changes, whereas AMH predominantly reflects the quantitative component of the functional follicular pool (Moolhuijsen and Visser, 2020)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a1bb89c4-2b24-4aff-808c-4e7fcf001390"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "This distinction is particularly relevant in clinical interpretation. Similar AMH concentrations in women of different ages do not necessarily imply equivalent reproductive potential, just as differences in AMH among women of the same age do not automatically indicate corresponding differences in oocyte quality (Moolhuijsen and Visser, 2020; Practice Committee of the American Society for Reproductive Medicine, 2020)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-d5d1e05a-72b0-42f6-a68d-43a6f20d102b",
+   "heading": "Anthropometric and metabolic influences on AMH",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "269da0b0-b955-447c-886b-4b4da22216a1"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Researchers are increasingly examining whether body composition and metabolic status contribute to variability in AMH concentrations. Several studies have reported lower circulating AMH concentrations among women with overweight or obesity, whereas others have failed to identify a consistent independent relationship."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "28a018ea-4aee-4f8d-b4ef-957c1d682243"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "A meta-analysis evaluating ovarian reserve in relation to body mass index and obesity suggested an overall negative correlation between adiposity and circulating AMH, although there was substantial heterogeneity among the included studies (Moslehi et al., 2018). In addition, a narrative review also concluded that evidence regarding an independent effect of obesity on AMH remains inconsistent (Oldfield et al., 2021)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "b0b8f237-f053-496b-84b7-5c59d079c102"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Importantly, lower circulating AMH in women with obesity should not automatically be interpreted as evidence of accelerated depletion of the ovarian follicular pool. Differences in circulating concentrations may reflect influences on AMH production, secretion, distribution, or metabolism rather than differences in follicle number alone (Oldfield et al., 2021)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "1b9b70a4-30b5-47a7-b8cd-ffca5bb0a443"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Potential explanations include insulin resistance and hyperinsulinemia, effects of adipokines on granulosa cells, changes in AMH production or metabolism, and hemodilution (Oldfield et al., 2021). Evidence has yet to establish any one of these mechanisms conclusively."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "1c15a392-7e53-4b81-9fb5-bacc49c39491"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Overall, current evidence suggests that adiposity may contribute to circulating AMH variability, but the magnitude and independence of this relationship remain uncertain. Consequently, anthropometric and metabolic characteristics should be considered potential modifiers of AMH concentrations rather than direct indicators of ovarian follicular depletion (Moslehi et al., 2018; Oldfield et al., 2021)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-ae09c26a-fd8f-4666-b67d-b40f29692c27",
+   "heading": "Influence of reproductive hormones on AMH concentration",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "e7c18cd3-9b41-412c-8267-48716c376d3a",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Gonadotropins"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "29b3273a-8cb6-448c-baab-770287240163"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "AMH and gonadotropins reflect different stages of follicular development. Follicle-stimulating hormone (FSH) is regulated through the hypothalamic-pituitary-gonadal axis and is influenced by ovarian feedback, particularly estradiol, progesterone and inhibins. During reproductive aging, declining AMH concentrations are generally accompanied by increasing FSH concentrations. The changes in AMH may become apparent earlier during progressive follicular depletion (La Marca and Volpe, 2006; Moolhuijsen and Visser, 2020)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2224eb75-cab8-4bde-b58c-322e754ff652"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "FSH also demonstrates considerable menstrual-cycle variation, whereas AMH is comparatively more stable (Khodavirdilou et al., 2022; Moolhuijsen and Visser, 2020). The two biomarkers should therefore be regarded as complementary rather than substitutable indicators of ovarian function."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "1720e89e-8ca4-471a-baa0-98cdfb15a96f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In normo-ovulatory women, the LH/FSH ratio has also been reported to correlate positively with serum AMH after adjustment for age (Lee et al., 2015)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "0c52aace-09fc-4e20-838d-63c55ccc3887"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The relationship between AMH and luteinizing hormone (LH) is less consistent. LH is not considered a conventional marker of ovarian reserve, and its relationship with AMH appears to depend more strongly on reproductive phenotype. This is particularly relevant in PMOS, where elevated AMH concentrations may coexist with an increased LH/FSH ratio. Assessment of both parameters may provide complementary information about the endocrine phenotype."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "eb4c52d8-e582-42c9-90ed-065f385d60a2",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Estradiol and Prolactin"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "c51f058a-1de7-4d78-8771-c54e58810b82"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "AMH and estradiol reflect different stages of follicular development. Estradiol production becomes particularly prominent during later follicular maturation and demonstrates pronounced cycle-dependent variation, whereas AMH primarily reflects the population of smaller growing follicles (La Marca and Volpe, 2006; Moolhuijsen and Visser, 2020)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "9a31b40b-e014-422b-81fe-24ef725a8184"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Experimental findings suggest that estradiol can act directly on ovarian AMH expression and that its effects differ depending on whether signaling occurs through estrogen receptor alpha (ERα) or beta (ERβ) (Grynberg et al., 2012)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "fb9290ca-fbf7-499e-9a20-0536d01b2d83"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Evidence concerning prolactin is significantly more limited. Although prolactin plays an important role in hypothalamic-pituitary-gonadal function, it is not considered a conventional marker of ovarian reserve. The available evidence does not show a consistent independent relationship between physiological prolactin concentrations and circulating AMH."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "43df20df-7726-4092-b9ed-ea5f1472afc1"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In general, reproductive hormones can contribute to variability in measured AMH or influence its clinical interpretation, but the type of influence differs significantly among individual hormone groups."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-e3827d5a-a363-42df-9046-19b939710a14",
+   "heading": "Thyroid function and AMH",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "e76bd57c-4afd-4a65-8818-5a3279aa5436"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Thyroid hormones participate in several aspects of reproductive physiology, including follicular development, ovulation, and steroidogenesis."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2d11bc76-90ce-43ad-a1d5-e880fe1fdacb"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "However, studies evaluating circulating AMH in relation to thyroid function have produced heterogeneous results. Some studies have suggested associations between altered TSH concentrations and lower AMH, including within selected euthyroid populations, whereas others have reported no meaningful relationship. Recent meta-analytic evidence suggests that these associations may differ according to the specific thyroid parameter and population studied. Significant positive correlations of AMH with FT3 and FT4 and negative correlations with total T3 and T4 have been reported in pooled analyses, while TSH–AMH associations appear to be influenced by several moderating factors, including estradiol, FT3, and FSH (Amani-Beni et al., 2025)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "b061f810-d87b-4769-85ea-7f6bb7f1e5ad"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Recent studies suggest that thyroid status should be considered part of the broader endocrine context in which AMH is interpreted, rather than as an established independent marker of ovarian reserve (Amani-Beni et al., 2025)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-1d556d9e-d340-46d5-932b-6decfd484414",
+   "heading": "PMOS as a distinct endocrine and metabolic context",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "99ae677b-7359-4d1b-94f2-18102edb66e2"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly termed polycystic ovary syndrome (PCOS), represents a distinct endocrine and metabolic context for AMH interpretation (Teede et al., 2026). Women with PMOS frequently exhibit increased circulating AMH concentrations, reflecting an increased number of small growing follicles together with alterations in follicular dynamics and granulosa-cell function (Teede et al., 2023; van der Ham et al., 2024)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "c07f7b91-85aa-4763-b127-b696b0f56551"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The interpretation of AMH in PMOS is further complicated by the frequent coexistence of insulin resistance, adiposity, hyperandrogenism, and altered gonadotropin secretion. These characteristics may influence circulating AMH concentrations and modify relationships between AMH and anthropometric or endocrine parameters."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "f2ec1585-0e60-4923-a60f-5c579f14355f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "For adults, international guidelines allow serum AMH to help identify polycystic ovarian morphology as part of a diagnostic algorithm. Diagnosis of the syndrome requires a broader assessment (Teede et al., 2023). A meta-analysis supports the diagnostic value of AMH, although results differed considerably with age, the populations studied, assay methods, and test cutoffs (van der Ham et al., 2024)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "cafc10ee-5013-42a7-841e-a101355a5be8"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Therefore, PMOS should be considered as a distinct multisystem endocrine and metabolic condition in which endocrine, metabolic, and ovarian characteristics may jointly influence circulating AMH concentrations and their clinical interpretation."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-75cc449a-2c06-444c-b3e7-f89e8884704d",
+   "heading": "Biological and analytical sources of AMH variability",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "f3938214-3601-4839-8bc0-cb17a29c0ea3"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Circulating AMH concentrations are influenced not only by biological differences in follicular activity but also by reproductive, lifestyle, preanalytical, and analytical factors (La Marca et al., 2013)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "bab04a28-c768-41c4-8b85-92f8c7c4ab92"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "A systematic review and meta-analysis found that AMH concentrations change measurably over the menstrual cycle (Khodavirdilou et al., 2022). These changes are generally smaller than those observed for many conventional reproductive hormones, but cycle timing can still contribute to variation in measured AMH."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "862b4e59-2755-4a09-bffa-4717bfa040d9"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Hormonal contraception represents another potential source of variation. Evidence from systematic reviews suggests that hormonal contraceptive use may be associated with reductions in circulating AMH, generally interpreted as reflecting suppression of follicular activity rather than permanent depletion of ovarian reserve (Amer et al., 2020)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "72a195e8-ea7e-4c62-84e9-6492e66bcf12"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Lifestyle characteristics may additionally contribute to interindividual variability, although findings are not entirely consistent. Cigarette smoking, for example, has been investigated as a potential determinant of ovarian reserve, but significant differences in AMH have not been uniformly demonstrated across populations (Bhide et al., 2022; La Marca et al., 2013)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "420c8f6e-7989-4af3-9906-6edb18187f6f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "AMH assays have historically lacked a common international standard. Differences in how platforms are calibrated and how they measure AMH can make their results difficult to compare (Ferguson et al., 2018)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "9fa68ab7-9a59-4e3d-bcad-2db75706b57b"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Modern automated AMH assays have improved analytical performance and reproducibility, but systematic differences between platforms remain possible (Punchoo and Bhoora, 2021; van Helden and Weiskirchen, 2015). Laboratory-related factors include assay calibration, analytical sensitivity, interference, sample handling, and the molecular forms of AMH detected by individual assays (Punchoo and Bhoora, 2021)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "6d3d26a9-c3a1-44db-95ec-7f2d98497186"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Recognition of these biological and analytical sources of variation is essential when comparing AMH concentrations between individuals, populations, and studies (Table 1)."
+       }
+      ]
+     },
+     {
+      "type": "tableBlock",
+      "attrs": {
+       "id": "2d6290fa-0f15-401e-914f-ba731ae38bff"
+      },
+      "content": [
+       {
+        "type": "tableCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "Factors influencing circulating anti-Müllerian hormone concentrations and their implications for interpretation"
+         }
+        ]
+       },
+       {
+        "type": "table",
+        "content": [
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "67f9c42d-7b24-48ee-b0e7-879a1e91e935"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Factor"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "48d0ccad-629a-4169-b06d-b39c9331c7d7"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Reported relationship with AMH"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c49051ed-25ec-41de-a7c8-9688894cb595"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Evidence"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "cc06545d-b432-49bc-9de0-298516c1ac3b"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Implications for interpretation"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d7c4505b-bad0-4248-bf7d-20e23465fe21"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Reproductive aging"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "7c9f1a8a-07d4-49be-a604-6a5068019130"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Progressive decline with advancing reproductive age"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "67690e1f-a08d-4da5-909a-ddacf1a49cbb"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Strong and consistent"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "9ee7c0c4-373b-4632-be29-ba5c7648b605"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Principal physiological determinant of AMH; interpretation should consider age-specific reference data"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "bd516d37-f2d1-4042-9b31-c1d297b10a51"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "BMI and obesity"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ede8f252-1d4f-45d0-a9ab-007f942d6449"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Frequently inverse, but findings are heterogeneous"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "1d43cc76-f865-4754-87eb-a9ed936d9b39"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Moderate; inconsistent across populations"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "2c77f57a-31f0-42bb-aab1-0da90759cea7"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Lower AMH in obesity should not automatically be interpreted as accelerated follicular depletion"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "17b66bb3-adf2-4cee-82d6-8bc6851fcba7"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "FSH"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "0f75762d-f30f-48c9-9cf4-32e3ad325963"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Generally inverse relationship"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c3b086ca-38e3-43f2-b105-71b9e6e303ce"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Relatively consistent"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "37ea5955-ad9b-49e2-a63b-a615571c595b"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "AMH and FSH provide complementary information on ovarian function; FSH is more cycle-dependent"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f1d78625-ea27-4365-93c2-79986dece2d0"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "LH"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "df5a79bf-4236-4f08-a215-3212ce8dda06"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Variable; phenotype-dependent"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "760c14ef-31f3-4208-8940-4de8f2b57314"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Limited to moderate"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ccf29f6a-3070-445e-a3d6-73b2873ac4ca"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Relationship may differ according to reproductive phenotype, particularly in PMOS"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "3bd6e960-93f0-4c64-b9ab-2f2e133e4482"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Estradiol"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "612b3141-f7a3-4121-9df7-75f67f31b5ad"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "No consistent independent relationship"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "b8981e2f-9d55-4336-946d-0b7e6b3b7c39"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Limited/heterogeneous"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "b8bf3115-a96c-43b7-bef0-053c0624f8e0"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Reflects a different stage of follicular development and should not be interpreted as equivalent to AMH"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "3ee59d42-3a17-438c-b73a-244c6ce34cd7"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Prolactin"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "bf1abe27-c470-4811-b1f6-39c5753de8bd"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "No consistent relationship established"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "cddbfb0a-e3e1-4adf-8f3e-813e9388ad0b"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Limited"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "b524a602-68ba-4011-9488-f404ebbe5238"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Not a conventional marker of ovarian reserve; evidence regarding AMH association remains insufficient"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "56ef6146-d667-48a8-86d5-25b52e40a2bb"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Thyroid function (TSH, FT4)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "1126d789-3784-42e1-b6cf-5d3f2858d8f4"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Findings inconsistent; no uniform independent association"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "1cf3c4a9-40a4-44ef-99f7-1c3347b53739"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Heterogeneous"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "7975ab22-c078-4ee9-b8d4-30f0b4fc1e36"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Thyroid status should be considered within the broader endocrine context rather than as an established determinant of AMH"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "28f6e301-7532-49cc-9035-59814f065471"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "PMOS"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "1f2d9d57-385c-4fb9-9830-e999edbd5fa2"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "AMH frequently increased"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "7aa3cad3-17b3-45b4-8504-f1897332e19c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Strong within affected populations"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "33f4529d-765a-44a9-af72-be2be7b74a51"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Distinct endocrine-metabolic phenotype; AMH should not be used as a stand-alone diagnostic test"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "1809a840-43dc-4c47-815a-4426273a08b2"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Menstrual-cycle phase"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "2a6c2631-2644-4460-8abd-5baea1f4b769"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Relatively small but measurable variation"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "25cfb8fd-2a03-4ce8-b022-58f6f2f33fed"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Moderate"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d68c1c3a-f43b-429d-97dc-3e66ac6d6287"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "AMH is comparatively stable but not completely cycle-independent"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "522182d0-4183-4a68-9965-80e94e5f5dd5"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Hormonal contraception"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c6ee5679-499c-4e87-9813-1f797a1046bb"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Frequently associated with lower measured AMH"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "1c9f5989-e1f1-4c51-a53b-41e94b157b23"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Moderate"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "999276f0-06c5-4843-b8ce-c88329731437"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Recent/current contraceptive exposure should be considered when interpreting AMH"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c3665c03-d606-4638-877b-2656ce9ff4fa"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Lifestyle factors"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "99723f83-8e17-4905-a002-0ab2e944104c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Small or inconsistent associations"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "61b548fb-4e33-4be1-9759-de6cca6a8898"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Limited"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "e3d1871f-283f-48c3-847c-13a5ff8c869c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "May contribute to interindividual variability, but evidence does not support strong universal effects"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f8ec8532-7f34-4a30-95ec-5aaff73e3e97"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Assay methodology"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f6c288ac-947c-483a-ad35-f6dc7416fa8c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Systematic differences may occur between platforms"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "2df935e7-2f4f-46c1-b29e-18dcaf5c65ea"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Strong methodological evidence"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d6c7669d-a1b8-4724-b295-ba85eac4084c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Assay-specific reference intervals and thresholds are preferable; results from different platforms may not be directly interchangeable"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "tableNotes",
+        "content": [
+         {
+          "type": "tableNote",
+          "attrs": {
+           "marker": ""
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Note: Evidence descriptors represent a qualitative narrative assessment of the available literature rather than a formal grading of evidence.",
+            "marks": [
+             {
+              "type": "italic"
+             }
+            ]
+           },
+           {
+            "type": "text",
+            "text": " Abbreviations: AMH, anti-Müllerian hormone; BMI, body mass index; FSH, follicle-stimulating hormone; LH, luteinizing hormone; FT4, free thyroxine; PMOS, polyendocrine metabolic ovarian syndrome; TSH, thyroid-stimulating hormone."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-c4c5aad0-1fac-47e3-8911-1eed82afa8c8",
+   "heading": "Clinical interpretation of AMH",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "0ae965c7-2a7a-43cd-98a1-fb9ec746ae70"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The clinical interpretation of AMH depends mainly on the clinical context for which the test is used. Circulating AMH primarily reflects the quantity of the small growing follicular pool and has particular value in predicting ovarian response to controlled ovarian stimulation (Broer et al., 2013; Moolhuijsen and Visser, 2020; Practice Committee of the American Society for Reproductive Medicine, 2020). Its ability to predict oocyte quality, spontaneous conception, or individual reproductive lifespan is substantially more limited (Moolhuijsen and Visser, 2020; Practice Committee of the American Society for Reproductive Medicine, 2020; Steiner et al., 2017)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "9bc7dc99-8375-4063-853a-58c39a3789bb"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Prospective evidence indicates that biomarkers of diminished ovarian reserve do not necessarily correspond to reduced natural fecundability in women without a history of infertility (Steiner et al., 2017). Chronological age therefore remains essential when interpreting AMH. A relatively high AMH concentration does not eliminate the reproductive consequences of advancing age, while a low AMH concentration should not, in isolation, be interpreted as evidence that natural conception is impossible (Moolhuijsen and Visser, 2020; Practice Committee of the American Society for Reproductive Medicine, 2020; Steiner et al., 2017)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "94cb2420-eb8d-4d24-8093-2f6c0254a3e9"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Researchers have examined whether AMH can help estimate reproductive lifespan and age at menopause. Circulating concentrations provide information about ovarian aging, but estimates for an individual woman remain uncertain (Depmann et al., 2018)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "cd101f3d-993c-4370-abf7-f1f82e8ad577"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Clinical interpretation should additionally consider reproductive phenotype. PMOS may be associated with substantially increased AMH concentrations (Teede et al., 2023; van der Ham et al., 2024), while hormonal contraception and other biological factors may influence measured values (Amer et al., 2020). Therefore, age-specific reference data may be more informative than universal cutoff values in certain situations (Hao et al., 2022; Ji et al., 2022; Lie Fong et al., 2012)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "35bd82b4-c4da-49bd-b8d8-07efff3323a3"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Analytical methodology represents another important limitation. Differences between AMH assays and incomplete standardization mean that clinical cutoff values and reference intervals should be interpreted in relation to the analytical platform on which they were established (Ferguson et al., 2018; Punchoo and Bhoora, 2021; van Helden and Weiskirchen, 2015)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "aadfa1e0-fadb-4547-a27f-9b574ab49846"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Consequently, AMH should be interpreted as one component of an integrated assessment of ovarian function rather than as an independent marker of reproductive potential (Dewailly et al., 2014; Moolhuijsen and Visser, 2020; Practice Committee of the American Society for Reproductive Medicine, 2020)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-74f2e227-43d7-4f73-b1bb-2e62be31f2bd",
+   "heading": "Conclusions and future perspectives",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "09dd9df8-ab2d-4d9b-9b8c-e879ac69a022"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "AMH is an established biomarker of functional ovarian reserve. Its interpretation is complex because several factors influence measured concentrations. Reproductive aging provides the principal physiological context for AMH variation, while anthropometric, metabolic, endocrine, reproductive, lifestyle, and analytical factors may additionally influence measured concentrations and their interpretation (Dewailly et al., 2014; La Marca et al., 2013; Moolhuijsen and Visser, 2020)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "36318790-db60-42ce-8adb-4ddc7d4b2f49"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The evidence supporting these influences is heterogeneous. Associations with reproductive aging are well established, whereas relationships with BMI and several endocrine parameters remain population- and context-dependent. PMOS represents a particularly important clinical context because altered follicular dynamics coexist with endocrine and metabolic abnormalities that may influence circulating AMH concentrations and their interpretation (Teede et al., 2023; van der Ham et al., 2024)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "5a43f24d-1b34-4cc7-b459-73adf2c5138d"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Comparisons across studies depend in part on how each assay measures AMH. Incomplete standardization also makes it difficult to apply the same clinical cutoff across platforms (Ferguson et al., 2018; Punchoo and Bhoora, 2021; van Helden and Weiskirchen, 2015)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "779b2314-6451-4556-889d-6b4e3857e62f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Future research should prioritize longitudinal studies in well-characterized populations. Standardized analytical methodology and simultaneous consideration of relevant reproductive, metabolic, and endocrine factors are also necessary. Such approaches may help to distinguish true biological determinants of AMH from secondary ones and facilitate clinical interpretation. The available evidence suggests that AMH is most informative when interpreted in relation to the clinical question, reproductive stage, endocrine phenotype, and analytical method rather than as an isolated measure of reproductive potential."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "acknowledgements": null,
+ "conflictOfInterest": "",
+ "funding": "",
+ "references": {
+  "type": "doc",
+  "content": [
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "2ca3ef29-6bc6-4eed-8c8f-a4b8e32bfef6"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Amani-Beni, R., Darouei, B., Ghadimi Nooran, S., et al., 2025. Thyroid function tests and serum anti-Müllerian hormone in various populations, is there any association? A systematic review and meta-analysis. Arch. Gynecol. Obstet. 311, 1489–1509. https://doi.org/10.1007/s00404-025-08015-5"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "f46707d3-94de-4439-9f61-07e08bf74966"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Amer, S.A.K.S., James, C., Al-Hussaini, T.K., Mohamed, A.A., 2020. Assessment of circulating anti-Müllerian hormone in women using hormonal contraception: a systematic review. J. Womens Health (Larchmt). 29, 100–110. https://doi.org/10.1089/jwh.2019.7733"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "5e826a8b-dc66-413c-82df-ddc868634bb7"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Bhide, P., Timlick, E., Kulkarni, A., Gudi, A., Shah, A., Homburg, R., Acharya, G., 2022. Effect of cigarette smoking on serum anti-Mullerian hormone and antral follicle count in women seeking fertility treatment: a prospective cross-sectional study. BMJ Open 12, e049646. https://doi.org/10.1136/bmjopen-2021-049646"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "0245321b-7e06-40f6-99c5-486607cf1f5e"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Broer, S.L., van Disseldorp, J., Broeze, K.A., Dolleman, M., Opmeer, B.C., Bossuyt, P., et al., 2013. Added value of ovarian reserve testing on patient characteristics in the prediction of ovarian response and ongoing pregnancy: an individual patient data approach. Hum. Reprod. Update. 19, 26–36. https://doi.org/10.1093/humupd/dms041"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "330a640e-864d-45e9-a77b-4db0a4f565b2"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Depmann, M., Eijkemans, M.J.C., Broer, S.L., Ramezani Tehrani, F., Solaymani-Dodaran, M., Azizi, F., et al., 2018. Does AMH relate to timing of menopause? Results of an individual patient data meta-analysis. J. Clin. Endocrinol. Metab. 103, 3593–3600. https://doi.org/10.1210/jc.2018-00724"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "bca8656a-faf9-40e3-b2b8-27c22508e63f"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Dewailly, D., Andersen, C.Y., Balen, A., Broekmans, F., Dilaver, N., Fanchin, R., et al., 2014. The physiology and clinical utility of anti-Müllerian hormone in women. Hum. Reprod. Update. 20, 370–385. https://doi.org/10.1093/humupd/dmt062"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "929d7589-fb93-4ba0-a887-b9147b2c03a7"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Durlinger, A.L.L., Visser, J.A., Themmen, A.P.N., 2002. Regulation of ovarian function: the role of anti-Müllerian hormone. Reproduction 124, 601–609. https://doi.org/10.1530/rep.0.1240601"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "20d3def9-5908-42df-b59b-f42978744933"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Ferguson, J.M., Pépin, D., Duru, C., Matejtschuk, P., Donahoe, P.K., Burns, C.J., 2018. Towards international standardization of immunoassays for Müllerian inhibiting substance/anti-Müllerian hormone. Reprod. Biomed. Online. 37, 631–640. https://doi.org/10.1016/j.rbmo.2018.08.012"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "40bc6a07-c2bf-4ac5-bc48-85a665fe3451"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Grynberg, M., Pierre, A., Rey, R., Leclerc, A., Arouche, N., Hesters, L., et al., 2012. Differential regulation of ovarian anti-Müllerian hormone (AMH) by estradiol through α- and β-estrogen receptors. J. Clin. Endocrinol. Metab. 97, E1649–E1657. https://doi.org/10.1210/jc.2011-3133"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "a8663d23-7ded-423f-a1c2-bc3282f1dd55"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Hao, Y., Yang, R., Li, J., Zhou, Z., Qian, W., Zhang, J., et al., 2022. Age-specific random day serum antimüllerian hormone reference values for women of reproductive age in the general population: a large Chinese nationwide population-based survey. Am. J. Obstet. Gynecol. 227, 883.e1–883.e18. https://doi.org/10.1016/j.ajog.2022.07.029"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "d025e68b-be05-4ed3-b09a-89e498b08d93"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Ji, M., Kim, K.R., Kim, H.K., Lee, W., Yun, Y.M., Chun, S., et al., 2022. Age group-specific reference intervals for the Elecsys anti-Müllerian hormone assay in healthy Korean women: a nationwide population-based study. Ann. Lab. Med. 42, 621–629. https://doi.org/10.3343/alm.2022.42.6.621"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "f4d3ba1c-4f5d-4bb7-b639-33e30974ba91"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Kelsey, T.W., Wright, P., Nelson, S.M., Anderson, R.A., Wallace, W.H.B., 2011. A validated model of serum anti-Müllerian hormone from conception to menopause. PLoS One 6, e22024. https://doi.org/10.1371/journal.pone.0022024"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "7e8b1bd0-6b21-408c-b96c-fa625a6f4bd7"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Khodavirdilou, R., Pournaghi, M., Rastgar Rezaei, Y., et al., 2022. Does anti-Müllerian hormone vary during a menstrual cycle? A systematic review and meta-analysis. J. Ovarian. Res. 15, 78. https://doi.org/10.1186/s13048-022-01006-z"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "30b979c5-d5bc-4bd4-83b4-43da51365f4a"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "La Marca, A., Grisendi, V., Griesinger, G., 2013. How much does AMH really vary in normal women? Int. J. Endocrinol. 2013, 959487. https://doi.org/10.1155/2013/959487"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "8c03a330-40c5-4288-a0eb-5fd8593d74d5"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "La Marca, A., Volpe, A., 2006. Anti-Müllerian hormone (AMH) in female reproduction: is measurement of circulating AMH a useful tool? Clin. Endocrinol (Oxf). 64, 603–610. https://doi.org/10.1111/j.1365-2265.2006.02533.x"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "60ef9620-a545-4f8d-995c-5628c8c26d1a"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Lee, J.E., Yoon, S.H., Kim, H.O., Min, E.G., 2015. Correlation between the serum luteinizing hormone to follicle-stimulating hormone ratio and the anti-Müllerian hormone levels in normo-ovulatory women. J. Korean Med. Sci. 30, 296–300. https://doi.org/10.3346/jkms.2015.30.3.296"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "b65c31cd-d6ad-4a00-a588-83a748612bc4"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Lie Fong, S., Visser, J.A., Welt, C.K., de Rijke, Y.B., Eijkemans, M.J.C., Broekmans, F.J., et al., 2012. Serum anti-Müllerian hormone levels in healthy females: a nomogram ranging from infancy to adulthood. J. Clin. Endocrinol. Metab. 97, 4650–4655. https://doi.org/10.1210/jc.2012-1440"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "5d38ebce-f278-4c3a-bbf9-b3e0b5d89d96"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Moolhuijsen, L.M.E., Visser, J.A., 2020. Anti-Müllerian hormone and ovarian reserve: update on assessing ovarian function. J. Clin. Endocrinol. Metab. 105, 3361–3373. https://doi.org/10.1210/clinem/dgaa513"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "ac7b68fb-f3e2-4799-ad2e-ce42948f06b2"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Moslehi, N., Shab-Bidar, S., Ramezani Tehrani, F., Mirmiran, P., Azizi, F., 2018. Is ovarian reserve associated with body mass index and obesity in reproductive aged women? A meta-analysis. Menopause 25, 1046–1055. https://doi.org/10.1097/GME.0000000000001116"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "783f3b29-1375-400e-89dc-d5d2643d224c"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Oldfield, A.L., Kazemi, M., Lujan, M.E., 2021. Impact of obesity on anti-Mullerian hormone (AMH) levels in women of reproductive age. J. Clin. Med. 10, 3192. https://doi.org/10.3390/jcm10143192"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "5503ce9f-6d7e-46a0-bd98-e8446f11b0b5"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Practice Committee of the American Society for Reproductive Medicine, 2020. Testing and interpreting measures of ovarian reserve: a committee opinion. Fertil. Steril. 114, 1151–1157. https://doi.org/10.1016/j.fertnstert.2020.09.134"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "e33557b7-670d-489a-8714-c62c0f133194"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Punchoo, R., Bhoora, S., 2021. Variation in the measurement of anti-Müllerian hormone-what are the laboratory issues? Front. Endocrinol (Lausanne). 12, 719029. https://doi.org/10.3389/fendo.2021.719029"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "a4d7bf0b-ebca-4f71-9cdb-59d740e6060f"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Steiner, A.Z., Pritchard, D., Stanczyk, F.Z., Kesner, J.S., Meadows, J.W., Herring, A.H., et al., 2017. Association between biomarkers of ovarian reserve and infertility among older women of reproductive age. JAMA 318, 1367–1376. https://doi.org/10.1001/jama.2017.14588"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "495c7951-87b7-427a-aef5-3e700e39c185"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Teede, H.J., Tay, C.T., Laven, J.J.E., Dokras, A., Moran, L.J., Piltonen, T.T., et al., 2023. Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome. J. Clin. Endocrinol. Metab. 108, 2447–2469. https://doi.org/10.1210/clinem/dgad463"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "c78123b1-76f2-4108-b0e0-91e615e39af8"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Teede, H.J., Bahri Khomami, M., Morman, R., Laven, J.S.E., Joham, A.E., Costello, M.F., Patil, M., Rees, D.A., Berry, L., Cree, M.G., Zhao, H., Norman, R.J., Dokras, A., Piltonen, T., Global Name Change Consortium, 2026. Polyendocrine metabolic ovarian syndrome, the new name for polycystic ovary syndrome: a multistep global consensus process. Lancet 407, 2329–2339. https://doi.org/10.1016/S0140-6736(26)00717-8"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "3f1185ff-839d-4eda-8a6a-072a43dad35d"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "van der Ham, K., Laven, J.S.E., Tay, C.T., Mousa, A., Teede, H., Louwers, Y.V., 2024. Anti-Müllerian hormone as a diagnostic biomarker for polycystic ovary syndrome and polycystic ovarian morphology: a systematic review and meta-analysis. Fertil. Steril. 122, 727–739. https://doi.org/10.1016/j.fertnstert.2024.05.163"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "afdf8d4d-4759-48da-8813-08dee04fbb12"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "van Helden, J., Weiskirchen, R., 2015. Performance of the two new fully automated anti-Müllerian hormone immunoassays compared with the clinical standard assay. Hum. Reprod. 30, 1918–1926. https://doi.org/10.1093/humrep/dev127"
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": {
+   "type": "doc",
+   "content": [
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "3d69ea98-d35b-4239-b309-eec8d70470cb"
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Антимилеров хормон како маркер за оваријална резерва: биолошка варијабилност и фактори што влијаат врз неговата интерпретација"
+      }
+     ]
+    }
+   ]
+  },
+  "abstract": {
+   "type": "doc",
+   "content": [
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "c199ab18-2f80-4419-a9d9-6f78df2a4336"
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Антимилеровиот хормон (AMH) е широко користен како биомаркер за функционална оваријална резерва. Неговата концентрација во циркулацијата ја одразува популацијата на преантралните и малите антрални фоликули. Репродуктивното стареење е главниот физиолошки фактор поврзан со намалувањето на AMH, но концентрациите значително варираат кај жени на слична возраст. Оваа варијабилност може да биде поврзана со разлики во антропометриските и метаболичките карактеристики, репродуктивниот ендокрин статус, функцијата на тироидната жлезда, репродуктивните нарушувања, факторите на животниот стил и аналитичката методологија. Наодите за индексот на телесна маса и дебелината се неусогласени. Некои студии известуваат за пониски концентрации на AMH кај жени со поголема застапеност на масно ткиво, додека други не наоѓаат независна поврзаност. Повеќето студии во областа на репродуктивната ендокринологија покажуваат дека AMH и фоликуло-стимулирачкиот хормон даваат комплементарни информации за оваријалната функција. Асоцијациите со лутеинизирачкиот хормон, естрадиолот и пролактинот се помалку конзистентни и се чини дека зависат од репродуктивниот фенотип. Сегашните докази не поддржуваат конзистентна независна поврзаност помеѓу функцијата на тироидната жлезда и циркулирачкиот AMH. Полиендокриниот метаболен оваријален синдром (PMOS), порано наречен синдром на полицистични јајници (PCOS), претставува посебен ендокрин и метаболички контекст во кој изменетата фоликуларна динамика, метаболните абнормалности и хормоналните нарушувања можат значително да влијаат на концентрациите на AMH и нивното толкување. Биолошката варијабилност, хормоналната контрацепција, карактеристиките на животниот стил и разликите меѓу аналитичките методи за определување на AMH дополнително го комплицираат споредувањето на резултатите кај поединци и помеѓу студии. Со оглед на сложеноста и важноста на оваа тема, сеопфатното разбирање на овие извори на варијабилност е од суштинско значење за соодветно клиничко толкување на AMH и неговата употреба како маркер за оваријална резерва."
+      }
+     ]
+    }
+   ]
+  },
+  "keywords": [
+   "антимилеров хормон",
+   "оваријална резерва",
+   "репродуктивно стареење",
+   "ендокрина варијабилност",
+   "полиендокрин метаболен оваријален синдром"
+  ]
+ }
+}

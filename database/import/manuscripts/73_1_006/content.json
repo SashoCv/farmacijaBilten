@@ -1,0 +1,3505 @@
+{
+ "schema": 1,
+ "title": {
+  "type": "doc",
+  "content": [
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "a4152fa8-7489-48be-b8ba-b2cc74f36beb"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "European distribution of the rs4988235 lactase persistence variant: a narrative review of population studies and clinical cohorts with reference to North Macedonia"
+     }
+    ]
+   }
+  ]
+ },
+ "runningTitle": "European distribution of the rs4988235 lactase persistence variant",
+ "abstract": {
+  "type": "doc",
+  "content": [
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "6101dd5e-7dae-4924-8202-41e13c47c9d6"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Primary adult-type hypolactasia is a genetically determined condition that in European populations is strongly associated with the polymorphism -13910 C>T (rs4988235). The variant lies in a regulatory region within "
+     },
+     {
+      "type": "text",
+      "text": "MCM6",
+      "marks": [
+       {
+        "type": "italic"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": ", upstream of the "
+     },
+     {
+      "type": "text",
+      "text": "LCT",
+      "marks": [
+       {
+        "type": "italic"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": " gene on chromosome 2q21. The frequency of this variant varies considerably across Europe. In general, lactase persistence is less common in Southern and Southeastern Europe and more common in Northern and Northwestern Europe."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "80de679d-5734-4c3a-934e-a671e10ed651"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "This review examines the genetic basis, geographical distribution, evolutionary background, clinical significance, and diagnostic approaches to primary adult-type hypolactasia. Particular attention is given to the distribution of rs4988235 across Europe and the available evidence from North Macedonia."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "b7bebd62-8336-4bd1-ba9f-a4fff101c944"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Genotypes associated with lactase persistence are common in the Northern and Northwestern European samples reviewed. In contrast, the available genetic data from North Macedonia come from a clinically selected group of patients with abdominal symptoms. In this group, the CC-13910 genotype was predominant, while the TT-13910 genotype was less common. Although these findings are consistent with the general pattern observed in Southern and Southeastern Europe, they cannot be used to estimate genotype frequencies in the general population of North Macedonia."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "461e0675-802c-45c7-b259-2c81bdfab2ff"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "To account for differences in study design, this review considers population-based studies separately from studies involving clinically selected patients. Population-based studies from North Macedonia and neighboring Balkan countries remain limited. Studies that combine representative sampling, rs4988235 genotyping and phenotypic assessment are needed. They would clarify the regional distribution of lactase non-persistence and its relationship with lactose malabsorption and symptomatic lactose intolerance."
+     }
+    ]
+   }
+  ]
+ },
+ "keywords": [
+  "primary adult-type hypolactasia",
+  "lactase persistence",
+  "LCT",
+  "MCM6",
+  "rs4988235",
+  "North Macedonia"
+ ],
+ "authors": [
+  {
+   "id": "au-1",
+   "givenName": "Ljubica",
+   "familyName": "Adzi-Andov",
+   "givenNameAlt": "Љубица",
+   "familyNameAlt": "Аџи-Андов",
+   "email": "ljubica.adziandov@ugd.edu.mk",
+   "orcid": "",
+   "phone": "",
+   "affiliations": [
+    "af-1",
+    "af-2"
+   ],
+   "corresponding": true
+  },
+  {
+   "id": "au-2",
+   "givenName": "Stefan",
+   "familyName": "Petrovski",
+   "givenNameAlt": "Стефан",
+   "familyNameAlt": "Петровски",
+   "email": "",
+   "orcid": "",
+   "phone": "",
+   "affiliations": [
+    "af-1",
+    "af-3"
+   ],
+   "corresponding": false
+  },
+  {
+   "id": "au-3",
+   "givenName": "Lidija",
+   "familyName": "Petrovska",
+   "givenNameAlt": "Лидија",
+   "familyNameAlt": "Петровска",
+   "email": "",
+   "orcid": "",
+   "phone": "",
+   "affiliations": [
+    "af-1",
+    "af-3"
+   ],
+   "corresponding": false
+  }
+ ],
+ "affiliations": [
+  {
+   "id": "af-1",
+   "text": "Faculty of Medical Sciences, Goce Delcev University, Krste Misirkov 10-A, 2000 Shtip, Republic of North Macedonia",
+   "textAlt": "Факултет за медицински науки, Универзитет „Гоце Делчев“, ул. „Крсте Мисирков“ бр. 10-А, 2000 Штип, Република Северна Македонија"
+  },
+  {
+   "id": "af-2",
+   "text": "Private Hospital for Gynecology and Obstetrics Dr. Organdziski, Goce Delchev 85/A, 2000 Shtip, Republic of North Macedonia",
+   "textAlt": "Приватна болница за гинекологија и акушерство „Д-р Органџиски“, ул. „Гоце Делчев“ бр. 85/А, 2000 Штип, Република Северна Македонија"
+  },
+  {
+   "id": "af-3",
+   "text": "Clinical Hospital Shtip, Ljuben Ivanov 25, 2000 Shtip, Republic of North Macedonia",
+   "textAlt": "Клиничка болница Штип, ул. „Љубен Иванов“ бр. 25, 2000 Штип, Република Северна Македонија"
+  }
+ ],
+ "sections": [
+  {
+   "key": "introduction",
+   "heading": "Introduction",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "445c8e6c-a967-4a7e-848c-3baad2bf60ba"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Lactose is the main carbohydrate in mammalian milk and is hydrolyzed in the small intestine by lactase-phlorizin hydrolase into glucose and galactose. Lactase activity is high during infancy but progressively declines after weaning in most humans. This genetically programmed reduction in lactase activity is referred to as lactase non-persistence or primary adult-type hypolactasia. Individuals who maintain sufficient lactase activity into adulthood exhibit the lactase-persistence (LP) phenotype (Misselwitz et al., 2019; Swallow, 2003)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "94680300-f7e9-40b7-a62d-57640bd88576"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "A major advance in understanding the genetic basis of adult-type hypolactasia was the identification of regulatory polymorphisms located upstream of the "
+       },
+       {
+        "type": "text",
+        "text": "LCT",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " gene. In European populations, lactase persistence is strongly associated with the -13910 C>T polymorphism (rs4988235), located within the neighboring "
+       },
+       {
+        "type": "text",
+        "text": "MCM6",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " gene (Enattah et al., 2002). The ancestral C allele, particularly the CC-13910 genotype, is associated with a decline in lactase activity during development. In contrast, the T-13910 allele is associated with continued lactase expression in adulthood (Enattah et al., 2002; Kuokkanen et al., 2003)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "8118f11d-e389-4158-9031-57c8b419d064"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The distribution of lactase persistence varies considerably across Europe. A broad southeast-to-northwest geographical gradient has been described, with LP reaching particularly high frequencies in Northern and Northwestern Europe and lower frequencies in Southern and Southeastern European populations (Ingram et al., 2009). This distribution represents an example of human gene-culture co-evolution (Ingram et al., 2009; Tishkoff et al., 2007)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "0186ab4f-5bf7-47a8-9ecc-ff548ded93da"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Importantly, lactase non-persistence, lactose malabsorption and lactose intolerance are related but distinct concepts. Lactase non-persistence refers to a genetically programmed decline in lactase activity. Lactose malabsorption describes incomplete intestinal digestion and absorption of lactose. Lactose intolerance refers to gastrointestinal symptoms following lactose ingestion in an individual with lactose malabsorption (Misselwitz et al., 2019)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a417a4c8-861b-439e-b61e-2e53130c2a08"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Although lactase persistence has been widely investigated in several Northern, Western and Central European populations, contemporary population-based genetic data remain limited for parts of Southeastern Europe and the Balkan countries. The aim of this narrative review is to summarize the genetic basis, geographical distribution, evolutionary background and clinical significance of primary adult-type hypolactasia. Particular attention is given to the -13910 C>T polymorphism and the available data from North Macedonia."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-3407d6b0-8db3-4e88-8f34-18b15187c864",
+   "heading": "Scope and literature selection",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a81e2378-5169-4e06-98d9-e3ec7ec992db"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "This article is a narrative review. It summarizes published studies on the rs4988235 (-13910 C>T) variant, its distribution across Europe, and its clinical significance, with particular attention to the symptomatic cohort from North Macedonia. Studies were selected according to their relevance to the review topic. No pooled prevalence estimates, formal risk-of-bias assessment, or systematic evidence grading were performed."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "9cb830fc-b691-418a-8483-e461d5209ba4"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The literature was searched primarily through PubMed/MEDLINE and Google Scholar using keywords such as “-13910 C>T polymorphism”, “rs4988235”, “lactase persistence”, “lactase non-persistence”, “primary adult-type hypolactasia”, and “lactose intolerance”. The review included recent publications and earlier studies on the genetics and evolution of lactase persistence. The literature selection focused on studies reporting genotype and allele frequencies, genotype–phenotype associations, and relevant clinical findings in European populations."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "e057cbe3-8923-46eb-aafa-910cd55defb8"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Table 1 summarizes rs4988235 genotype and T-allele frequencies from selected European studies. The included studies are not necessarily nationally representative, and genotype frequencies should not be interpreted as rates of symptomatic lactose intolerance. Table 2 compares the previously published North Macedonian cohort with selected clinical cohorts from other European countries. The last literature search was performed in August 2026."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-dfc603d3-9f34-4384-ac7b-e21f7d525a8e",
+   "heading": "Genetic basis of primary adult-type hypolactasia",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "fd5a0e88-796a-4a78-8d48-6d71a67ff4e0"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Lactase-phlorizin hydrolase is encoded by the "
+       },
+       {
+        "type": "text",
+        "text": "LCT",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " gene on chromosome 2. The enzyme is mainly expressed at the brush border of mature enterocytes in the small intestine."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "3e1208b0-45c5-4374-83e9-574fd7b60c6b"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In individuals with lactase non-persistence, lactase expression progressively declines during childhood, whereas lactase-persistent individuals maintain substantial enzyme activity throughout adult life (Misselwitz et al., 2019; Swallow, 2003)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "019d8680-91c5-4e02-b97e-83b8c0dfa50e"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The -13910 C>T variant is located approximately 14 kb upstream of "
+       },
+       {
+        "type": "text",
+        "text": "LCT",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ", within intron 13 of the neighboring "
+       },
+       {
+        "type": "text",
+        "text": "MCM6",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " gene (Enattah et al., 2002). The "
+       },
+       {
+        "type": "text",
+        "text": "MCM6",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " gene is not directly involved in lactose digestion, but this region contains regulatory elements that influence "
+       },
+       {
+        "type": "text",
+        "text": "LCT",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " transcription."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2defdd28-fa0b-4865-97fa-aaeb47cfe517"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Functional studies have shown differences in lactase activity and "
+       },
+       {
+        "type": "text",
+        "text": "LCT",
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " transcription between genotypes. These findings support the regulatory role of this region (Kuokkanen et al., 2003)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "23b95e1a-ea7b-47ab-8ccf-ef305c71b714"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Within populations of European ancestry, CC-13910 is generally associated with lactase non-persistence, whereas CT-13910 and TT-13910 are associated with lactase persistence. The T allele has a largely dominant effect, meaning that one copy is generally sufficient for lactase persistence in adulthood (Ingram et al., 2009; Swallow, 2003)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "5f734a10-e067-4307-985a-6dce677d4740"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Population comparisons should therefore consider not only TT frequency but also the combined CT+TT frequency, which more appropriately represents genetically predicted lactase persistence."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "05f380fc-ee18-471f-b426-2964dd50ee2c"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "However, rs4988235 should not be regarded as a universal marker of lactase persistence. This limitation is particularly relevant in Southeastern Europe and the Balkans, where genetic diversity may affect the interpretation of a single genetic variant."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "e3bdc442-d301-467e-a4d6-cd019f55ff77"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Functional regulatory variants evolved independently in African and Middle Eastern pastoral populations, illustrating convergent evolution. This diversity limits the diagnostic value of -13910 C>T testing alone in people of non-European or mixed ancestry (Tishkoff et al., 2007; Enattah et al., 2008)"
+       },
+       {
+        "type": "text",
+        "text": ".",
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "220e122e-7384-422c-b04d-df2160b00017"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The CC-13910 genotype does not exclude the presence of other genetic variants associated with lactase persistence. In addition, rs4988235 genotyping cannot diagnose or rule out secondary lactase deficiency caused by intestinal disease."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "18438815-7418-4e90-a9e4-e7574b8dd158"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Clinical interpretation should consider ancestry, age, dietary habits, and symptoms, together with phenotypic testing."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-47ea5394-079e-4b0e-ae5d-d6c41d5a2865",
+   "heading": "European distribution of lactase persistence and non-persistence",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "8e4dcb5c-35e0-4cc6-aad3-3014032afc01"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The distribution of LCT -13910 C>T polymorphism shows noticeable geographical variation across Europe. A broad southeast-to-northwest gradient has repeatedly been described, although substantial population-specific variation exists (Davey Smith et al., 2009; Ingram et al., 2009). Sampling design affects comparisons between studies. Population-based cohorts describe geographical variation, whereas clinical cohorts may overrepresent people with gastrointestinal symptoms or suspected lactose malabsorption. These two levels of evidence are therefore considered separately in this review."
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "attrs": {
+       "id": "db80a139-4fa1-4392-84a6-3a7d1e03066c",
+       "level": 2
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Population-based and population-relevant European studies"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "4fca09a1-6f7f-4c9e-9bf8-e21d30397d2c"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In this review, population-based studies are those in which participants were selected from a defined population. These studies are not necessarily nationally representative. Population-relevant studies use nonrandom samples in which specific gastrointestinal symptoms are not a recruitment criterion. A clinical convenience sample consists of patients selected through symptoms or healthcare attendance. Regional population-based studies and laboratory-based samples do not necessarily represent the entire national population."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "bb8558c6-08f6-4b36-84e4-5703040e0cbd"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Age, sex, geography, ancestry, healthcare contact and ascertainment can all influence generalizability. The sample classifications and denominators are specified in Table 1."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "1ae6e9b7-f0a6-4460-ad12-87adef54d306"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In Great Britain, rs4988235 was investigated in 3,344 women aged 60–79 years recruited from 23 towns. The genotype distribution was 6.8% CC, 37.0% CT and 56.2% TT, corresponding to a combined CT+TT frequency of 93.2% (Davey Smith et al., 2009). The study also found geographical differences within Great Britain. However, because only women aged 60–79 years from selected towns were included, the results cannot be considered nationally representative of all age groups."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "46d9dda7-c77e-467f-8040-a7739ebff1e8"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In Finland, Anthoni et al. (2007) genotyped 1,900 working-age adults. The genotype distribution was 18% CC, 47% CT and 35% TT, corresponding to an LP-associated CT+TT frequency of 82%. Participants were recruited through primary healthcare laboratories rather than probability-based national sampling. Therefore, the findings may not represent the general Finnish population."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "f2b51310-6edc-47b4-a873-4175465906e7"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In Estonia, Lember et al. (2006) investigated a randomly selected regional population sample from Väike-Maarja. Genotype frequencies were reported for 314 individuals of Estonian ancestry, with CC, CT, and TT frequencies of 24.8%, 47.5%, and 27.7%, respectively. The combined CT+TT frequency was 75.2%. Although the study used population-based recruitment, its regional sampling frame does not establish national representativeness."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a13c5b47-da88-44e2-ac45-f3cfed86db27"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In the Czech/Slav population, analysis of 288 individuals demonstrated genotype frequencies of 23.6% CC, 50.7% CT and 25.7% TT. The combined CT+TT frequency was 76.4%. Participants were recruited using quota sampling, so the results should not be considered nationally representative (Hubácek et al., 2017)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "3f7dbd7e-d1ad-47f1-9eb7-970b0aa85ff3"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In Southern Europe, Anagnostou et al. (2009) studied 965 individuals from 20 locations in Italy and Greece. The T-13910 allele frequency varied from 7.2% in Sardinia to 23.7% in northeastern Italy, showing considerable variation within Southern Europe. These values represent allele frequencies and should not be directly compared with the combined CT+TT genotype frequencies reported for other populations."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "89835989-72fd-4dc1-9f01-98614070d770"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Table 1 illustrates the geographical variation in rs4988235 across the selected European populations. The British sample had the highest CT+TT frequency among studies reporting genotypes. The study from Italy and Greece reported T-allele frequencies, which use a different denominator. Differences in sampling methods, age, and population characteristics also limit comparisons between studies."
+       }
+      ]
+     },
+     {
+      "type": "tableBlock",
+      "attrs": {
+       "id": "4af71f20-5d9b-4ce3-89b0-75ee74345934"
+      },
+      "content": [
+       {
+        "type": "tableCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "European studies reporting rs4988235 genotype and T-allele frequencies"
+         }
+        ]
+       },
+       {
+        "type": "table",
+        "content": [
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ec0e693c-b0f0-4340-ae07-6ba2fe6ef645"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Country / study"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "b421dca0-31f5-4662-b527-fd39d369dfdb"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Sampling frame"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "4f636f95-a8ce-4fd7-ab84-e57dc1a3386b"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "N"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c8af3fb6-4b08-48cd-9e92-e67210cab533"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "CC (%)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "09aff1e2-0ce4-4304-9df0-8511e05561c3"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "CT (%)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "17cf6d2d-3fca-4517-a5e2-24c0fbd97b89"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "TT (%)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d276bb9b-6664-4f07-9d12-b10722267254"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "CT+TT (%)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "b56e033e-1718-45f7-8ce4-eb91c20429f4"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "T-allele (%)"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c2f48ef4-dc5e-425f-bc1c-9cc6c2b211f6"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Great Britain (Davey Smith et al., 2009)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c85d891e-0499-41ff-bbb7-dbf36dad7b53"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Population-based; women 60–79 years, 23 towns"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ce1c973e-44ab-4cf8-950e-d2ffdc74bee5"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "3,344"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "5e5403e8-64c9-4dc6-b1cd-d13f9a4f868c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "6.8"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "7b380f3a-c367-4342-b0b0-cd91984a7694"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "37.0"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "b95b9613-1c1b-467a-a518-42d056eb8a06"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "56.2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f508f532-8fda-4753-bae7-346bff69a964"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "93.2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "3f1f2f8a-6f6e-49fa-9809-7b871ee115c4"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "—"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "5e27a10b-d9d9-4d9e-8d32-d09a6c3b84b8"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Finland (Anthoni et al., 2007)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "673bf423-c156-44aa-9ee3-40d629dedd02"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Healthcare laboratory sample; working-age adults"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "04e1ce1e-2c98-429b-9b9a-31c81e419d7a"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "1,900"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c45e1e19-11de-4566-87fd-1ef0440f7cca"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "18.0"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "104eb3e2-2fd6-401b-821e-6c8ad9a50965"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "47.0"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d1cd92ba-48d1-4f6b-91cc-fcdd91e0dd6f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "35.0"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "2c18309b-745e-4b40-a26b-00c183493a47"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "82.0"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "0c052266-5be3-4af4-a091-2cedd04674d3"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "—"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "68628f49-a20c-48ab-8773-19195353c152"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Estonia (Lember et al., 2006)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "fae5d13c-7176-46cc-a7bc-b75d57913cdb"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Population-based; regional random sample"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "136bf107-55f7-47c5-8a7d-130661cb69c9"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "314"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "e8a756a0-fb28-42e9-a9ff-bbaebc004a4f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "24.8"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "42b0cb3a-f61e-4bb9-ae21-2d12e297c0b4"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "47.5"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "57b88c53-c492-4ac2-bff7-595e30a48c88"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "27.7"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f2376f08-e3a1-4a79-8ef9-605aa59a1d38"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "75.2"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "0ba96120-f95a-4278-a8b6-e82e107db26e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "—"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "710cfd13-7522-4f6d-ae7e-35062a552a02"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Czech Republic (Hubácek et al., 2017)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c69b2f15-b359-4b0f-b8e0-12172416b28a"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Population-relevant; quota sample"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "256a8a31-d8ac-487a-899d-e7e5435859dd"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "288"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "9b599bfb-cffc-43f4-9411-f9017419b6e5"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "23.6"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "2d67c6e9-2fd9-4e61-a1bf-7d8e20cd91c4"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "50.7"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "d5028f31-6d50-4914-bf03-cc18d3dbfd0f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "25.7"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "bc292494-650a-4081-a775-8bdf9e5be3d6"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "76.4"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c045691d-cdfc-4eb3-b233-10ca71f47771"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "—"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "54973b82-d3d7-45ce-a851-112191415707"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Italy / Greece (Anagnostou et al., 2009)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "82ca23f7-3535-43ab-92c8-938c06978e1a"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Multi-location sample; 20 localities"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ed57bfd9-3d27-489b-8a48-2c763c35b9dc"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "965"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "da56a9fe-9b6d-4128-9169-be240739727c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "—"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "897fb4e7-ddb9-4f3b-bfbe-f32c952163ba"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "—"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "4ef170d3-e2a3-4864-b770-c4057543b755"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "—"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "5da39980-f355-48c4-9de8-bfc7f63a636d"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "—"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "1af6d88c-9e29-4b13-ab44-720fc6e21e6e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "7.2–23.7"
+               },
+               {
+                "type": "text",
+                "text": "a",
+                "marks": [
+                 {
+                  "type": "superscript"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "tableNotes",
+        "content": [
+         {
+          "type": "tableNote",
+          "attrs": {
+           "marker": ""
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Notes. CC, CT and TT are rs4988235 genotypes. CT+TT is the proportion carrying at least one T allele (genetically predicted lactase persistence, LP, in populations of European ancestry); it does not indicate measured lactose absorption or symptomatic lactose intolerance. Genotype and T-allele frequencies are different measures and should not be directly compared. Study samples differ in design and should not be interpreted as nationally representative estimates."
+           }
+          ]
+         },
+         {
+          "type": "tableNote",
+          "attrs": {
+           "marker": "a"
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Range of reported regional T-allele frequencies; it is not equivalent to the proportion of individuals with CT+TT genotypes. —, allele frequency not reported in this table or no comparable pooled genotype distribution presented."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-115ef894-5a9a-4e97-9fd4-d82f5406d5d6",
+   "heading": "North Macedonia and clinically investigated European cohorts",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "b4326a66-af2e-4732-adff-41ce5c5e70c9"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Contemporary data from North Macedonia differ methodologically from the population-based and population-relevant studies described above. The North Macedonian study included 161 individuals presenting with gastrointestinal symptoms rather than a randomly selected sample from the general population. The cohort comprised 82 females and 79 males aged 1–67 years (Adzi-Andov et al., 2025)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "c0040854-4aea-4475-91c7-3a970a1e5522"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The genotype distribution was 64.6% CC, 31.7% CT and 3.7% TT, corresponding to a combined CT+TT frequency of approximately 35.4% (Adzi-Andov et al., 2025). Because the participants were selected based on gastrointestinal symptoms, the observed CC frequency of 64.6% cannot be used to estimate the prevalence of lactase non-persistence in the general population of North Macedonia."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "96785f4b-b631-4305-937a-a3e7cc403f4e"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Patients with the CC genotype may be overrepresented because the study included individuals with gastrointestinal symptoms. In young children, lactase activity may not yet have declined, even in those with the CC-13910 genotype. Therefore, this genotype alone does not confirm current lactase deficiency or lactose malabsorption. Age-specific genotype–phenotype analyses are not available from the summarized data."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "d7ce5bb3-7361-488a-b4ca-2c644a36f34f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Table 2 compares the previously published North Macedonian cohort with selected European clinical cohorts investigated for gastrointestinal symptoms or suspected lactose malabsorption. In Austria, Enko et al. (2014) studied 263 consecutive patients with suspected lactose malabsorption: 19.4% were CC, 51.7% CT and 28.9% TT genotype. In a Hungarian gastroenterology outpatient cohort of 496 patients with symptoms of lactose intolerance, the corresponding genotype frequencies were 48.1% CC, 40.5% CT and 11.4% TT (Buzás et al., 2016). In a Spanish pediatric cohort of 493 children with suspected functional gastrointestinal disorders, the genotype distribution was 46.0% CC, 39.5% CT and 14.4% TT (Couce et al., 2020). Differences in age, referral criteria, and clinical indications limit comparisons across cohorts."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "11ee3bda-f8a2-4b22-bfe7-a02851e07da0"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Other clinical studies from Southern Europe provide additional information but are less suitable for direct comparison with the cohorts in Table 2. In Portugal, Manco et al. (2013) evaluated 40 adults with nonspecific gastrointestinal complaints associated with milk consumption. The T-13910 allele frequency was 0.363 and did not differ significantly from that in the general Portuguese population. Concordance between genotyping and breath testing was 94%. In Italy, Di Stefano et al. (2009) studied 32 consecutive patients with functional gastrointestinal symptoms using both lactose breath testing and C/T-13910 genotyping. This highlights the complementary but non-identical information provided by genotype and phenotype."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "1ed6e63a-a6fb-4ac5-8f9c-523ad3eaa98c"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "All numerical data from North Macedonia presented in this review were previously published by Adzi-Andov et al. (2025). The present review compares these findings with European studies and does not include new patient data."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "9e52e388-d004-4de9-8c21-e8b332434453"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The genotype distribution varies among European clinical cohorts, even when participants are selected because of gastrointestinal symptoms. The higher CC frequency observed in the North Macedonian cohort may reflect both population differences and clinical selection. Differences in age, referral criteria, and diagnostic methods should also be considered."
+       }
+      ]
+     },
+     {
+      "type": "tableBlock",
+      "attrs": {
+       "id": "97b50a27-873c-4c78-bbff-f28096106e6c"
+      },
+      "content": [
+       {
+        "type": "tableCaption",
+        "content": [
+         {
+          "type": "text",
+          "text": "rs4988235 genotype distribution in selected European clinical cohorts"
+         }
+        ]
+       },
+       {
+        "type": "table",
+        "content": [
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "8d370e1f-2857-48ba-90e7-8ea6a78a7b3e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Country / study"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "241ea7c5-b504-4ec5-b58b-3baba5da1925"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Clinical setting"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f0f76eaf-6da0-479c-9578-128ca8e5f9af"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "N"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "edf805a5-c77c-4b80-982c-92138a0db46d"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "CC (%)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "7c8bba8b-532a-48b0-a2a7-92ef3e475499"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "CT (%)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "38580d05-86d5-474f-95bc-71b47ef0862b"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "TT (%)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableHeader",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "eac47b2e-13ea-4bb0-9d85-59ccd921c660"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "CT+TT (%)"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "01f4bd99-add8-469f-8c68-2eb3a868baf3"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "North Macedonia (Adzi-Andov et al., 2025)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "37f8393b-d03e-46ee-bd27-dba9a4ede87a"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Individuals with abdominal / GI symptoms"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "46b8f00f-f6f7-4c3e-a8c3-15c292e925e9"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "161"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "337f61df-8401-45dc-87c7-b0e235ff4ef3"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "64.6"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "660f0233-d9da-4d24-8c89-61beb908e958"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "31.7"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "baa5fc15-5b48-4c54-894f-b9e021d8b111"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "3.7"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "40f5c3c6-5e25-462c-b781-6715b00a84e4"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "35.4"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "5f3f1913-882c-4fbe-be83-cd5b154fc86c"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Austria (Enko et al., 2014)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "e3604036-eafa-4d3f-87f8-b3048cded269"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Suspected lactose malabsorption"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "3fa7eb3a-0984-4e79-ab78-079301967eb7"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "263"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "73ab7c4f-d805-4974-9cab-784e2b2cf143"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "19.4"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "e0074d52-7405-4a0f-8d79-d4fb3b8f757b"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "51.7"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ed54daf7-5e08-45b3-bebf-ce1b7cb04ea1"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "28.9"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f8ee0c17-bd3a-4bf0-8d1b-4a03ce62099d"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "80.6"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "ead501d4-44ab-439c-a141-4dfd5a07e6ce"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Hungary (Buzás et al., 2016)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "81356a39-9c40-47e9-a561-595bc5486054"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Gastroenterology outpatients with symptoms of lactose intolerance"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "9c888e20-b349-4cf2-8a44-e7581791f87e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "496"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f400cb96-f006-4120-9d01-efbfa351f9ee"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "48.1"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "3d27d61c-6445-498f-a3c1-924209a1314e"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "40.5"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "c5745968-fc97-41d2-9cc8-32be24f0cdd1"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "11.4"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "18a7c036-7792-46bd-a559-762380bef5e5"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "51.9"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "tableRow",
+          "content": [
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "1ef0fd2e-a2f0-46e5-b8af-2f9938eccf27"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Spain (Couce et al., 2020)"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "b40ad84e-9203-4e79-9bbf-a4bd8e7902c2"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "Children with suspected functional gastrointestinal disorders"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "f490dfd7-2bcc-4c9e-8fed-0c96ab218693"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "493"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "b0b80ad2-b8b4-416d-ac10-59d333bac709"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "46.0"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "29d6354d-3298-42d1-8664-44b31207ef2f"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "39.5"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "8afe3743-4bba-4a6f-b2d4-957898c3a570"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "14.4"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "type": "tableCell",
+            "attrs": {
+             "colspan": 1,
+             "rowspan": 1,
+             "colwidth": null,
+             "align": null
+            },
+            "content": [
+             {
+              "type": "paragraph",
+              "attrs": {
+               "id": "28586d42-3457-49e1-b2b2-e6fa039aa6a3"
+              },
+              "content": [
+               {
+                "type": "text",
+                "text": "54.0"
+               },
+               {
+                "type": "text",
+                "text": "a",
+                "marks": [
+                 {
+                  "type": "superscript"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "tableNotes",
+        "content": [
+         {
+          "type": "tableNote",
+          "attrs": {
+           "marker": ""
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Notes. GI, gastrointestinal; CC, CT and TT, rs4988235 genotypes; LP, lactase persistence. CT+TT represents genetically predicted LP in populations of European ancestry, not measured lactose absorption or symptomatic intolerance. Clinical cohorts differ in age and referral criteria and are not nationally representative. The North Macedonian results were previously published by Adzi-Andov et al. (2025); no new patient data are reported."
+           }
+          ]
+         },
+         {
+          "type": "tableNote",
+          "attrs": {
+           "marker": "a"
+          },
+          "content": [
+           {
+            "type": "text",
+            "text": "Calculated from rounded reported percentages;"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-fa950b27-4774-4a02-b35c-681797463046",
+   "heading": "Evolutionary background",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "0b4c4d88-2b7e-458b-a7f9-944ef61a8265"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Lactase non-persistence represents the ancestral human phenotype, whereas adult lactase persistence is a more recent evolutionary adaptation associated with dairying (Ingram et al., 2009; Tishkoff et al., 2007). Population-genetic modelling by Itan et al. (2009) suggested that selection for the European -13910*T allele may have begun approximately 7,500 years ago among dairying populations in a region between the central Balkans and Central Europe."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "c65af55f-6cfe-4f13-9d13-4be155126139"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Archaeological evidence indicates that dairy consumption began before lactase persistence became widespread in Europe. Ancient DNA studies show that the lactase-persistence-associated allele was uncommon in several European populations during the Bronze Age. Burger et al. (2020) reported low frequencies of the lactase persistence-associated allele in Bronze Age samples from northern Germany, Southeastern Europe (including Mokrin in present-day Serbia), and Eastern Europe. This suggests that the rise of rs4988235 in Central and Northern Europe was probably not driven by steppe expansions, and that strong positive selection for lactase persistence continued across various parts of Europe over the past 3,000 years."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "4712c283-fa6d-415b-a018-06a52a66252d"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "More recent archaeological and genetic analyses suggest that habitual milk consumption alone may not fully explain the strength of this selection. Evershed et al. (2022) proposed that famine and infectious-disease burden may have increased the selective advantage of lactase persistence among dairy-consuming populations."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "72634a7f-6580-407b-acd6-1aec042ca787"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The proposed region of early selection is an evolutionary inference based on a model, not evidence that present-day populations in the central Balkans and Central Europe have a high prevalence of lactase persistence. Subsequent migration, population expansion, population admixture, and natural selection have strongly influenced the present-day European distribution."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-2b947254-6faf-4aa3-9ffe-4e890e373689",
+   "heading": "Clinical significance and diagnosis",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "854caef2-36b6-4020-9e47-bfbaa19c86ec"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Reduced lactase activity may result in incomplete hydrolysis of lactose in the small intestine. In the colon, bacteria ferment unabsorbed lactose, producing gases and metabolites. Unabsorbed lactose also increases intestinal water content through osmosis. Clinical manifestations may include abdominal pain, bloating, gas, and diarrhea (Misselwitz et al., 2019). In people of European ancestry, the CC-13910 genotype indicates a predisposition to primary adult-type hypolactasia. Genotyping alone cannot establish current lactose malabsorption or symptomatic intolerance. In children, this distinction is particularly important because lactase activity may not yet have declined. Clinical expression depends on lactose dose, meal composition, intestinal transit, gut microbiota, and individual visceral sensitivity."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "624ff59e-a357-4c02-b76d-8b1833e189b8"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Systematic evidence also shows that gastrointestinal symptoms and self-reported milk intolerance have limited diagnostic accuracy for lactose malabsorption (Jellema et al., 2010). Primary hypolactasia in adults must be further differentiated from secondary lactase deficiency caused by damage to the small intestinal mucosa. Hydrogen breath testing assesses current lactose malabsorption. Genotyping the -13910 C>T variant identifies an inherited predisposition to primary lactase non-persistence in relevant European populations (Enattah et al., 2002; Misselwitz et al., 2019)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "c2a2409d-fee6-489f-a65e-8fc8403957f0"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Comparative studies show good but incomplete agreement between genetic testing and breath testing. An Austrian clinical series showed only moderate agreement between genetic and H"
+       },
+       {
+        "type": "text",
+        "text": "2",
+        "marks": [
+         {
+          "type": "subscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": "/CH"
+       },
+       {
+        "type": "text",
+        "text": "4",
+        "marks": [
+         {
+          "type": "subscript"
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " breath testing (Enko et al., 2014). Agreement was good in a Hungarian outpatient cohort, although results differed in 11.1% of cases (Buzás et al., 2016). Genetic and phenotypic tests therefore provide complementary information."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "custom-33bbab85-9ebe-4fdf-b130-8ab681de35d1",
+   "heading": "Discussion",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "70a84341-cd5f-4e8e-ad41-cfc828c5f57e"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Two types of evidence help place the North Macedonian findings in a European context. First, population-based and population-relevant genetic studies describe a broad southeast-to-northwest gradient in lactase persistence (Anagnostou et al., 2009; Anthoni et al., 2007; Davey Smith et al., 2009; Hubácek et al., 2017; Ingram et al., 2009; Lember et al., 2006). Second, the available North Macedonian study is a clinically selected cohort. It should therefore be compared with other clinically investigated European series as well as with population-level data (Adzi-Andov et al., 2025; Buzás et al., 2016; Couce et al., 2020; Di Stefano et al., 2009; Enko et al., 2014; Manco et al., 2013)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a106154c-1128-4ca6-a9cf-34b5438f084c"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In the samples reviewed, the combined CT+TT frequency was 93.2% in Great Britain, 82.0% in Finland, 75.2% in Estonia and 76.4% in the Czech Republic (Anthoni et al., 2007; Davey Smith et al., 2009; Hubácek et al., 2017; Lember et al., 2006). Southern European data from Italy and Greece report T-13910 allele frequencies (Anagnostou et al., 2009). These observations provide an independent geographical framework against which the North Macedonian findings can be interpreted."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "a20a2222-6b9e-4f43-91f4-b8c5b4b0083a"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Within the North Macedonian symptomatic cohort, CC-13910 accounted for 64.6% and TT for only 3.7%, with CT+TT representing approximately 35.4% (Adzi-Andov et al., 2025). Direct comparison with general-population cohorts would be inappropriate because symptom-based recruitment may enrich for lactase-non-persistent individuals. Nevertheless, comparison with other clinical cohorts provides additional context: CC-13910 accounted for 19.4% in the Austrian series, 48.1% in the Hungarian series and 46.0% in the Spanish pediatric cohort (Buzás et al., 2016; Couce et al., 2020; Enko et al., 2014)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "2d11290b-84a3-4db6-aefa-345242a9b28c"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The clinical comparisons show that genotype distributions vary substantially even among symptom-selected cohorts. Differences in age, referral criteria, and diagnostic methods make it difficult to distinguish the effects of population genetics from those of clinical selection. The high CC frequency and low TT frequency observed in the North Macedonian symptomatic cohort are compatible with the broader Southern and Southeastern European pattern. Representative population data are needed to estimate the size of any geographical difference."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "fa9996c4-9635-42d3-b629-de4f57e847e1"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The distinction between TT frequency and overall genetically predicted lactase persistence is also important. Because the T allele is largely dominant in European populations, both CT and TT individuals are generally classified as genetically lactase persistent (Ingram et al., 2009; Swallow, 2003). The combined CT+TT frequency is more informative for estimating genetically predicted lactase persistence. Reporting TT separately shows how common homozygosity for the T allele is."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "b1c9fde1-6cf7-4b60-9583-a3c17e7e753f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "In the Portuguese study, the T-allele frequency did not differ significantly between participants who reported gastrointestinal complaints after consuming milk and the general-population sample (Manco et al., 2013). This finding illustrates why symptom reports alone are insufficient to infer differences in allele frequency."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "195586c7-503e-45dc-90ee-f3f73776242b"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The evolutionary evidence adds a further dimension. Modelling suggests that the central Balkans-Central European region may have played an important role in the early selection of European lactase persistence (Itan et al., 2009). However, ancient DNA shows that the persistence-associated allele remained uncommon in Bronze Age Southeastern Europe (Burger et al., 2020). Contemporary genotype patterns therefore reflect a long history of migration, admixture and differential selection rather than a simple preservation of the allele's putative early geographical origin."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "147b22ae-e382-413a-8043-3e2d00b7820f"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "A major limitation identified by this review is the shortage of standardized population-genetic studies from Southeastern Europe. Broader genotype-phenotype analyses have previously highlighted the incompleteness of genetic data from parts of this region (Itan et al., 2010). Recent hospital-based data from Romania provide a further example of clinically selected rather than nationally representative sampling in the region (Pienar et al., 2023)."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "8c75f990-7dee-414b-ad78-2e025906d2d9"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "These comparisons are descriptive. Variation in genotype frequencies cannot be attributed causally to geography, because the studies differ in recruitment design and age structure. In addition, CT+TT is a genotype-based proxy for predicted persistence among people of European ancestry, not a measured phenotype. T-allele frequency and CT+TT prevalence are different measures."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "e17b92e9-bcb9-47f6-b17e-295ad5d75b53"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "The available North Macedonian data therefore generate a clear and testable research question: does the high CC-13910 frequency observed among symptomatic individuals reflect the genotype distribution of the broader population, or is it substantially enriched by clinical selection? A future study using randomly selected individuals from the general population could directly address this question. Ideally, standardized rs4988235 genotyping should be combined with hydrogen breath testing and systematic symptom assessment so that lactase non-persistence, lactose malabsorption, and symptomatic lactose intolerance can be distinguished."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "conclusion",
+   "heading": "Conclusion",
+   "body": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "de6e7c87-d53a-4c97-946e-70fa334c1b84"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Primary adult-type hypolactasia is characterized by substantial geographical genetic heterogeneity across Europe. Population-level studies support a broad increase in lactase persistence from Southern and Southeastern towards Northern and Northwestern Europe. The available North Macedonian data derive from a clinically selected symptomatic cohort and therefore cannot provide a national prevalence estimate. Nevertheless, the predominance of CC-13910 and the very low TT-13910 frequency are compatible with the broader Southern/Southeastern European genetic pattern."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "attrs": {
+       "id": "b71980b8-770a-481b-b60f-7197adf4bebd"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "Age, referral criteria, and diagnostic methods vary across European clinical cohorts. These differences make it difficult to determine whether the high CC frequency in the North Macedonian cohort reflects population structure or symptom-based selection. To the best of our knowledge, representative population-based data on rs4988235 genotype frequencies in North Macedonia remain unavailable. A representative sample would help determine whether the genotype pattern in symptomatic patients reflects that of the general population. It would also clarify where North Macedonia fits within the European gradient in lactase persistence."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "acknowledgements": null,
+ "conflictOfInterest": "",
+ "funding": "",
+ "references": {
+  "type": "doc",
+  "content": [
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "9705ead6-9614-4aa6-af43-172e7e9be078"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Adzi-Andov, L., Momirovska, A., Cvetkovic, D., Todorovska, M., Petrovski, S., Petrovska, L., 2025. The lactase -13910C>T polymorphism (rs4988235) in Macedonian individuals with abdominal symptoms. Open Access Maced. J. Med. Sci. 13(1), 38–43. https://doi.org/10.3889/oamjms.2025.11988."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "65f1da21-a555-47d3-abcc-2bcc17115548"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Anagnostou, P., Battaggia, C., Coia, V., Capelli, C., Fabbri, C., Pettener, D., Destro-Bisol, G., Luiselli, D., 2009. Tracing the distribution and evolution of lactase persistence in Southern Europe through the study of the T(-13910) variant. Am. J. Hum. Biol. 21(2), 217–219. https://doi.org/10.1002/ajhb.20851."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "8339c257-b676-47a9-afa8-0be5bb0c06ca"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Anthoni, S.R., Rasinperä, H.A., Kotamies, A.J., Komu, H.A., Pihlajamäki, H.K., Kolho, K.L., Järvelä, I.E., 2007. Molecularly defined adult-type hypolactasia among working age people with reference to milk consumption and gastrointestinal symptoms. World J. Gastroenterol. 13(8), 1230–1235. https://doi.org/10.3748/wjg.v13.i8.1230."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "9188e952-b362-48d8-9a1f-ed3abc9c521b"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Burger, J., Link, V., Blöcher, J., Schulz, A., Sell, C., Pochon, Z., Diekmann, Y., Žegarac, A., Hofmanová, Z., Winkelbach, L., Reyna-Blanco, C.S., Bieker, V., Orschiedt, J., Brinker, U., Scheu, A., Leuenberger, C., Bertino, T.S., Bollongino, R., Lidke, G., Stefanović, S., Jantzen, D., Kaiser, E., Terberger, T., Thomas, M.G., Veeramah, K.R., Wegmann, D., 2020. Low prevalence of lactase persistence in Bronze Age Europe indicates ongoing strong selection over the last 3,000 years. Curr. Biol. 30(21), 4307–4315.e13. https://doi.org/10.1016/j.cub.2020.08.033."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "de0373ef-1d38-4a58-a3ab-0622d236cad7"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Buzás, G., Fodor, F., Csókay, B., 2016. Accuracy of lactase gene C/T-13910 polymorphism and hydrogen breath test in a gastroenterology outpatient clinic: a retrospective study. Orv. Hetil. 157(25), 1007–1012 (in Hungarian). https://doi.org/10.1556/650.2016.30462."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "59244c70-2159-4c9c-9379-e385cd1564ec"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Couce, M.L., Sánchez-Pintos, P., González-Vioque, E., Leis, R., 2020. Clinical utility of LCT genotyping in children with suspected functional gastrointestinal disorder. Nutrients 12(10), 3017. https://doi.org/10.3390/nu12103017."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "16ba47c6-d286-4dd0-ab73-1fb6ad2dc2b7"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Davey Smith, G., Lawlor, D.A., Timpson, N.J., Baban, J., Kiessling, M., Day, I.N.M., Ebrahim, S., 2009. Lactase persistence-related genetic variant: population substructure and health outcomes. Eur. J. Hum. Genet. 17(3), 357–367. https://doi.org/10.1038/ejhg.2008.156."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "d8a52804-dfe6-4c7f-87e6-ef05f6feb6dd"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Di Stefano, M., Terulla, V., Tana, P., Mazzocchi, S., Romero, E., Corazza, G.R., 2009. Genetic test for lactase non-persistence and hydrogen breath test: is genotype better than phenotype to diagnose lactose malabsorption? Dig. Liver Dis. 41(7), 474–479. https://doi.org/10.1016/j.dld.2008.09.020."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "3b01eab9-b205-4265-87ee-f7fac4b02cc7"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Enattah, N.S., Jensen, T.G.K., Nielsen, M., Lewinski, R., Kuokkanen, M., Rasinperä, H., El-Shanti, H., Seo, J.K., Alifrangis, M., Khalil, I.F., Natah, A., Ali, A., Natah, S., Comas, D., Mehdi, S.Q., Groop, L., Vestergaard, E.M., Imtiaz, F., Rashed, M.S., Meyer, B., Troelsen, J., Peltonen, L., 2008. Independent introduction of two lactase-persistence alleles into human populations reflects different history of adaptation to milk culture. Am. J. Hum. Genet. 82(1), 57–72. https://doi.org/10.1016/j.ajhg.2007.09.012."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "df6aa0c9-df88-4608-a6bf-9f2240eb18ae"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Enattah, N.S., Sahi, T., Savilahti, E., Terwilliger, J.D., Peltonen, L., Järvelä, I., 2002. Identification of a variant associated with adult-type hypolactasia. Nat. Genet. 30(2), 233–237. https://doi.org/10.1038/ng826."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "e8d5b933-d7d5-41ac-aace-496a0d1baf59"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Enko, D., Rezanka, E., Stolba, R., Halwachs-Baumann, G., 2014. Lactose malabsorption testing in daily clinical practice: a critical retrospective analysis and comparison of the hydrogen/methane breath test and genetic test (C/T-13910 polymorphism) results. Gastroenterol. Res. Pract. 2014, 464382. https://doi.org/10.1155/2014/464382."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "e9418dbf-eb6a-478b-a5dd-c35231a4ccc1"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Evershed, R.P., Davey Smith, G., Roffet-Salque, M., et al., 2022. Dairying, diseases and the evolution of lactase persistence in Europe. Nature 608(7922), 336–345. https://doi.org/10.1038/s41586-022-05010-7."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "aa11b03a-fb33-485d-b72f-a7f1c61b9b5a"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Hubácek, J.A., Adámková, V., Šedová, L., Olišarová, V., Adámek, V., Tóthová, V., 2017. Frequency of adult type-associated lactase persistence LCT-13910C/T genotypes in the Czech/Slav and Czech Roma/Gypsy populations. Genet. Mol. Biol. 40(2), 450–452. https://doi.org/10.1590/1678-4685-GMB-2016-0071."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "196c7981-003e-4c2a-a424-e2e8d80077fa"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Ingram, C.J.E., Mulcare, C.A., Itan, Y., Thomas, M.G., Swallow, D.M., 2009. Lactose digestion and the evolutionary genetics of lactase persistence. Hum. Genet. 124(6), 579–591. https://doi.org/10.1007/s00439-008-0593-6."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "57a1216b-3b8c-4943-bc33-4001cece1dd9"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Itan, Y., Jones, B.L., Ingram, C.J.E., Swallow, D.M., Thomas, M.G., 2010. A worldwide correlation of lactase persistence phenotype and genotypes. BMC Evol. Biol. 10, 36. https://doi.org/10.1186/1471-2148-10-36."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "7bc835f5-13c8-4921-a0da-798e4eed9c22"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Itan, Y., Powell, A., Beaumont, M.A., Burger, J., Thomas, M.G., 2009. The origins of lactase persistence in Europe. PLoS Comput. Biol. 5(8), e1000491. https://doi.org/10.1371/journal.pcbi.1000491."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "f00af2d9-c4df-4605-a470-10002247204e"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Jellema, P., Schellevis, F.G., van der Windt, D.A.W.M., Kneepkens, C.M.F., van der Horst, H.E., 2010. Lactose malabsorption and intolerance: a systematic review on the diagnostic value of gastrointestinal symptoms and self-reported milk intolerance. QJM 103(8), 555–572. https://doi.org/10.1093/qjmed/hcq082."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "ad76731e-3161-495e-952f-24bad564f8b5"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Kuokkanen, M., Enattah, N.S., Oksanen, A., Savilahti, E., Orpana, A., Järvelä, I., 2003. Transcriptional regulation of the lactase-phlorizin hydrolase gene by polymorphisms associated with adult-type hypolactasia. Gut 52(5), 647–652. https://doi.org/10.1136/gut.52.5.647."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "35577b98-8b98-43bb-b2d2-f240e05982e4"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Lember, M., Torniainen, S., Kull, M., Kallikorm, R., Saadla, P., Rajasalu, T., Komu, H., Järvelä, I., 2006. Lactase non-persistence and milk consumption in Estonia. World J. Gastroenterol. 12(45), 7329–7331. https://doi.org/10.3748/wjg.v12.i45.7329."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "91957fc3-6fed-48da-9ed4-52985d925560"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Manco, L., Pires, S., Lopes, A.I., Figueiredo, I., Albuquerque, D., Alvarez, M., Rocha, J., Abade, A., 2013. Distribution of the -13910C>T polymorphism in the general population of Portugal and in subjects with gastrointestinal complaints associated with milk consumption. Ann. Hum. Biol. 40(2), 205–208. https://doi.org/10.3109/03014460.2012.754943."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "0850beee-8ab3-4cd3-9122-90be67aa7805"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Misselwitz, B., Butter, M., Verbeke, K., Fox, M.R., 2019. Update on lactose malabsorption and intolerance: pathogenesis, diagnosis and clinical management. Gut 68(11), 2080–2091. https://doi.org/10.1136/gutjnl-2019-318404."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "f4ba056c-674a-4354-992f-9ee481ec4399"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Pienar, C., Pop, L., Lăzărescu, M., Costăchescu, R., Mogoi, M., Mare, R., Șeclăman, E., 2023. Genetic predisposition to primary lactose intolerance does not influence dairy intake and health-related quality of life in Romanian children: a hospital-based cross-sectional study. Children (Basel). 10(6), 1075. https://doi.org/10.3390/children10061075."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "27eb0dac-b641-4679-abb8-5ca490720ca4"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Swallow, D.M., 2003. Genetics of lactase persistence and lactose intolerance. Annu. Rev. Genet. 37, 197–219. https://doi.org/10.1146/annurev.genet.37.110801.143820."
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "attrs": {
+     "id": "ef0f5ea8-38aa-4bed-9183-9f5462509dcb"
+    },
+    "content": [
+     {
+      "type": "text",
+      "text": "Tishkoff, S.A., Reed, F.A., Ranciaro, A., Voight, B.F., Babbitt, C.C., Silverman, J.S., Powell, K., Mortensen, H.M., Hirbo, J.B., Osman, M., Ibrahim, M., Omar, S.A., Lema, G., Nyambo, T.B., Ghori, J., Bumpstead, S., Pritchard, J.K., Wray, G.A., Deloukas, P., 2007. Convergent adaptation of human lactase persistence in Africa and Europe. Nat. Genet. 39(1), 31–40. https://doi.org/10.1038/ng1946."
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": {
+   "type": "doc",
+   "content": [
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "d215c649-f545-401d-b6f7-9904d04ce55a"
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Европска распределба на варијантата rs4988235 поврзана со лактазна перзистенција: наративен преглед на популациски студии и клинички кохорти со осврт на Северна Македонија"
+      }
+     ]
+    }
+   ]
+  },
+  "abstract": {
+   "type": "doc",
+   "content": [
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "696f48f8-f31a-43d7-a188-224b5e385831"
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Примарната хиполактазија од адултен тип е генетски детерминирана состојба, која кај европските популации е силно поврзана со полиморфизмот -13910 C>T (rs4988235). Се наоѓа во регулаторниот регион на генот "
+      },
+      {
+       "type": "text",
+       "text": "MCM6",
+       "marks": [
+        {
+         "type": "italic"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": ", проксимално од генот "
+      },
+      {
+       "type": "text",
+       "text": "LCT,",
+       "marks": [
+        {
+         "type": "italic"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " кој ја кодира лактазата, на хромозомот 2q21. Распределбата на оваа варијанта покажува изразена географска хетерогеност низ Европа. Генерално перзистенцијата на лактазата е помалку застапена во Јужна и Југоисточна Европа, а значително почеста во Северна и Северозападна Европа. Овој ревијален труд ги сумира генетската основа, географската распределба, еволутивната позадина, клиничкото значење и дијагностичките пристапи за примарната хиполактазија од адултен тип. Посебно внимание се посветува на европската распределба на rs4988235 и достапните податоци од Северна Македонија. Популациските студии генерално покажуваат генотипови поврзани со лактазна перзистенција во Северна и Северозападна Европа. Спротивно на тоа, достапните генетски податоци од Северна Македонија доаѓаат од клинички селектиранa група пациенти со абдоминални симптоми кои покажуваат доминација на CC-13910 и ниска фреквенција на TT-13910 генотипот. Иако овие наоди се во согласност со општиот модел забележан во Јужна и Југоисточна Европа, тие не можат да се користат за проценка на фреквенциите на генотиповите кај општата популација на Северна Македонија. За да се земат предвид разликите во дизајнот на студијата, овој преглед ги разгледува студиите базирани на популација одделно од студиите што вклучуваат клинички избрани пациенти. Популациски студии од Северна Македонија и соседните балкански земји остануваат ограничени."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "7e50f153-1f58-421d-8e71-a33f578f901f"
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Потребни се репрезентативни популациски студии што ја комбинираат генотипизацијата на rs4988235 со фенотипската проценка за попрецизно дефинирање на регионалната распределба на генетски условениот дефицит на лактаза и неговата поврзаност со лактозна малапсорпција и симптоматска лактозна интолеранција."
+      }
+     ]
+    }
+   ]
+  },
+  "keywords": [
+   "примарна хиполактазија од адултен тип",
+   "лактазна перзистенција",
+   "LCT",
+   "MCM6",
+   "rs4988235",
+   "Северна Македонија"
+  ]
+ }
+}

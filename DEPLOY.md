@@ -314,11 +314,22 @@ it is not installed yet.
 
 ### Papers accepted outside the system
 
+The papers are kept in git under `database/import/manuscripts/` (one folder
+each). After `git pull`, one command imports and publishes every one not on
+the site yet (early online, without pages and DOI); run again, it skips the
+ones already done:
+
+```bash
+php artisan journal:publish-imports            # --dry-run lists them first
+```
+
+Single papers, by hand:
+
 A paper reviewed by e-mail (before the back-office) is brought in as an
 accepted manuscript and published on the journal template with
 `journal:import-manuscript`. Its folder holds `content.json` (the manuscript
 content, figures naming their image file), `meta.json` (`type`, `language`,
-`received`, `accepted` as `YYYY-MM`) and the figure images. It is recorded
+`received`, `accepted` as `YYYY-MM`, `issue` such as `73-1`) and the figure images. It is recorded
 under the first admin unless `--editor=EMAIL` names another.
 
 ```bash
