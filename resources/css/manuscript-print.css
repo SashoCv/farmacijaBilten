@@ -200,6 +200,15 @@ body {
     break-inside: auto;
 }
 
+/* A table caption never stays alone at the foot of a page. */
+.ms .ms-table-caption {
+    break-after: avoid;
+}
+
+.ms .ms-table-block tr {
+    break-inside: avoid;
+}
+
 .ms thead {
     display: table-header-group;
 }

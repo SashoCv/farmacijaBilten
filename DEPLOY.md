@@ -312,6 +312,25 @@ it is not installed yet.
 | Scheduled tasks                    | `php artisan schedule:list`                                                 |
 | Maintenance mode                   | `php artisan down` / `php artisan up`                                       |
 
+### Papers accepted outside the system
+
+A paper reviewed by e-mail (before the back-office) is brought in as an
+accepted manuscript and published on the journal template with
+`journal:import-manuscript`. Its folder holds `content.json` (the manuscript
+content, figures naming their image file), `meta.json` (`type`, `language`,
+`received`, `accepted` as `YYYY-MM`) and the figure images. It is recorded
+under the first admin unless `--editor=EMAIL` names another.
+
+```bash
+php artisan journal:import-manuscript ~/import/73_1_005 --issue=73-1 --preview=/tmp/73_1_005.pdf   # look first; nothing is saved
+php artisan journal:import-manuscript ~/import/73_1_005 --issue=73-1 --publish --no-pages
+```
+
+`--no-pages` publishes early online without page numbers (the PDF counts from
+1); without `--publish` the manuscript waits in the issue to be published from
+the back-office. Adding the DOI and pages to an article already published
+this way (a new PDF) is not automated yet.
+
 ## 9. Troubleshooting
 
 | Symptom                                                             | Cause and fix                                                                                                        |

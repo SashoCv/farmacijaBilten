@@ -71,6 +71,7 @@ export function eventLabel(type: string): string {
         decision: 'Decision',
         resubmitted: 'Revision received',
         note_to_author: 'Message from the editorial office',
+        imported: 'Added by the editorial office (reviewed outside the system)',
         assigned_to_issue: 'Placed in an issue',
         removed_from_issue: 'Removed from the issue',
         published: 'Published online',

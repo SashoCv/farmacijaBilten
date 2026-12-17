@@ -103,8 +103,11 @@ final class Publishing
      * an uploaded PDF the PDF is made from the manuscript; its pages then
      * start at the manuscript's first page (or the page after the issue's
      * last article) and the last page is set from the PDF.
+     *
+     * Without pagination (early online, before the issue is paged) the
+     * article gets no pages and the PDF is numbered from 1.
      */
-    public function publish(Manuscript $m, ?UploadedFile $upload, User $admin): Article
+    public function publish(Manuscript $m, ?UploadedFile $upload, User $admin, bool $paginate = true, bool $notify = true): Article
     {
         $m->loadMissing('journalIssue');
         $issue = $m->journalIssue;
@@ -119,10 +122,10 @@ final class Publishing
 
         $content = ManuscriptPresenter::content($m);
         $folder = 'volumes/Volume '.$issue->volume.'_'.($issue->kind === Issue::KIND_SUPPLEMENT ? 'S' : '').$issue->number;
-        $pdf = $upload ?? $this->makePdf($m, $content, $issue);
+        $pdf = $upload ?? $this->makePdf($m, $content, $issue, $paginate);
 
         try {
-            return $this->createArticle($m, $pdf, $admin, $issue, $content, $folder);
+            return $this->createArticle($m, $pdf, $admin, $issue, $content, $folder, $notify);
         } finally {
             if (! $pdf instanceof UploadedFile) {
                 @unlink($pdf->getPathname());
@@ -135,9 +138,11 @@ final class Publishing
      *
      * @param  array<string, mixed>  $content
      */
-    private function makePdf(Manuscript $m, array $content, Issue $issue): File
+    private function makePdf(Manuscript $m, array $content, Issue $issue, bool $paginate = true): File
     {
-        if (! $m->first_page) {
+        if (! $paginate) {
+            $m->forceFill(['first_page' => null, 'last_page' => null])->save();
+        } elseif (! $m->first_page) {
             $m->forceFill(['first_page' => self::nextPage($issue), 'last_page' => null])->save();
         }
 
@@ -145,7 +150,7 @@ final class Publishing
             $path = $this->renderer->render($m, $content);
 
             // The footer prints "1 – 5": render again when the last page was not right.
-            $last = $this->renderer->pages ? $m->first_page + $this->renderer->pages - 1 : null;
+            $last = $paginate && $this->renderer->pages ? $m->first_page + $this->renderer->pages - 1 : null;
 
             if ($last !== null && $last !== $m->last_page) {
                 $m->forceFill(['last_page' => $last])->save();
@@ -174,7 +179,7 @@ final class Publishing
     }
 
     /** @param  array<string, mixed>  $content */
-    private function createArticle(Manuscript $m, UploadedFile|File $pdf, User $admin, Issue $issue, array $content, string $folder): Article
+    private function createArticle(Manuscript $m, UploadedFile|File $pdf, User $admin, Issue $issue, array $content, string $folder, bool $notify = true): Article
     {
         $article = DB::transaction(function () use ($m, $pdf, $admin, $issue, $content, $folder) {
             $last = Article::where('issue_id', $issue->id)->pluck('number')->map(fn ($n) => (int) $n)->max() ?? 0;
@@ -233,7 +238,10 @@ final class Publishing
 
         self::flush();
         $m->refresh();
-        $m->submitter->notify(new ArticlePublished($m, $article));
+
+        if ($notify) {
+            $m->submitter->notify(new ArticlePublished($m, $article));
+        }
 
         // Register the DOI at once, when the editorial office has turned it on.
         if (Crossref::automatic() && DepositXml::isOurs($article->doi)) {

@@ -137,7 +137,11 @@ final class ManuscriptRenderer
         }
 
         $html .= $this->blocks($summary['abstract'] ?? null);
-        $html .= $this->keywordsLine($otherLabels['keywords'], (array) ($summary['keywords'] ?? []));
+
+        // Older papers have a summary without key words: no empty label.
+        if (array_filter((array) ($summary['keywords'] ?? []), fn ($k) => is_string($k) && trim($k) !== '') !== []) {
+            $html .= $this->keywordsLine($otherLabels['keywords'], (array) $summary['keywords']);
+        }
         $html .= '</section>';
 
         $html .= '</div></article>';

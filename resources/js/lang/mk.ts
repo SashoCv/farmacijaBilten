@@ -1667,6 +1667,7 @@ const mk: Record<string, string> = {
     'Close and publish the issue': 'Затвори и објави го бројот',
     'Place in an issue': 'Стави во број',
     'Issue and publishing': 'Број и објавување',
+    'Added by the editorial office (reviewed outside the system)': 'Внесен од редакцијата (рецензиран надвор од системот)',
     'Placed in an issue': 'Ставен во број',
     'Removed from the issue': 'Отстранет од бројот',
     PDF: 'PDF',
